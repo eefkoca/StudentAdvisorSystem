@@ -75,6 +75,10 @@ namespace StudentAdvisorSystem.Services
             if (!AllowedExtensions.Contains(extension))
                 return ServiceResult<Submission>.Fail("Only .pdf, .docx, .pptx and .zip files are accepted.");
 
+            // SVTP-34: only one version may wait for review at a time.
+            if (await _db.Submissions.AnyAsync(s => s.AssignmentID == assignmentId && s.ReviewStatus == ReviewStatus.Pending))
+                return ServiceResult<Submission>.Fail("Your previous version is still waiting for the advisor's review.");
+
             var previous = await _db.Submissions.CountAsync(s => s.AssignmentID == assignmentId);
             var stored = await _storage.SaveAsync(content, extension);
             var now = Now;

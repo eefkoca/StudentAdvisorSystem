@@ -113,6 +113,10 @@ namespace StudentAdvisorSystem.Services
                 return ServiceResult.Ok();
             }
 
+            // SVTP-35: a meeting whose time has passed can only be rejected.
+            if (appointment.AppointmentDate <= Now)
+                return ServiceResult.Fail("This meeting time has already passed; the request can only be rejected.");
+
             if (appointment.Slot != null)
             {
                 if (appointment.Slot.IsBooked)
