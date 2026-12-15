@@ -29,6 +29,10 @@ jobs:
         with:
           dotnet-version: '8.0.x'
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Prepare results folder
         run: |
           mkdir -p "$RESULTS"
@@ -59,6 +63,7 @@ jobs:
           fi
           cd "$GITHUB_WORKSPACE/StudentAdvisorSystem"
           dotnet ef migrations list --no-build --configuration Release 2>&1 | tee "$RESULTS/migrations-list.txt" || true
+          dotnet ef migrations has-pending-model-changes --no-build --configuration Release 2>&1 | tee "$RESULTS/model-check.txt" || true
 
       - name: Unit and integration tests (with coverage)
         id: tests
@@ -92,9 +97,10 @@ jobs:
           dotnet run --no-build -c Release --project StudentAdvisorSystem --urls http://localhost:5092 > "$RESULTS/app.log" 2>&1 &
           for i in $(seq 1 60); do curl -s -o /dev/null http://localhost:5092/Account/Login && break; sleep 2; done
           curl -s -o /dev/null -w "login page HTTP %{http_code}\n" http://localhost:5092/Account/Login | tee "$RESULTS/smoke.txt"
-          python -m pip install --quiet playwright==1.48.0
-          python -m playwright install --with-deps chromium > /dev/null
-          python e2e/e2e_flow.py --base-url http://localhost:5092 --out "$RESULTS/e2e"
+          set -o pipefail
+          python -m pip install --quiet playwright==1.48.0 2>&1 | tee "$RESULTS/e2e-setup.log"
+          python -m playwright install --with-deps chromium >> "$RESULTS/e2e-setup.log" 2>&1
+          python e2e/e2e_flow.py --base-url http://localhost:5092 --out "$RESULTS/e2e" 2>&1 | tee "$RESULTS/e2e.log"
 
       - name: Publish results to the ci-results branch
         if: always()

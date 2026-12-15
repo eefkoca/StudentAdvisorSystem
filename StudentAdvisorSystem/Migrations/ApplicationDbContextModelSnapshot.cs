@@ -39,16 +39,26 @@ namespace StudentAdvisorSystem.Migrations
                     b.Property<int>("GroupID")
                         .HasColumnType("int");
 
-                    b.Property<int?>("ProjectGroupID")
+                    b.Property<int?>("RequestedByID")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SlotID")
                         .HasColumnType("int");
 
                     b.Property<string>("Status")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("Topic")
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)");
 
                     b.HasKey("ID");
 
-                    b.HasIndex("ProjectGroupID");
+                    b.HasIndex("GroupID");
+
+                    b.HasIndex("SlotID");
 
                     b.ToTable("Appointments");
                 });
@@ -65,7 +75,8 @@ namespace StudentAdvisorSystem.Migrations
                         .HasColumnType("int");
 
                     b.Property<string>("Description")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(2000)
+                        .HasColumnType("nvarchar(2000)");
 
                     b.Property<DateTime>("DueDate")
                         .HasColumnType("datetime2");
@@ -73,25 +84,24 @@ namespace StudentAdvisorSystem.Migrations
                     b.Property<int>("GroupID")
                         .HasColumnType("int");
 
-                    b.Property<int?>("ProjectGroupID")
-                        .HasColumnType("int");
-
                     b.Property<string>("Status")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
 
                     b.Property<string>("Title")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
 
                     b.HasKey("ID");
 
-                    b.HasIndex("ProjectGroupID");
+                    b.HasIndex("GroupID");
 
                     b.ToTable("Assignments");
                 });
 
-            modelBuilder.Entity("StudentAdvisorSystem.Models.ProjectGroup", b =>
+            modelBuilder.Entity("StudentAdvisorSystem.Models.AvailabilitySlot", b =>
                 {
                     b.Property<int>("ID")
                         .ValueGeneratedOnAdd()
@@ -102,11 +112,41 @@ namespace StudentAdvisorSystem.Migrations
                     b.Property<int>("AdvisorID")
                         .HasColumnType("int");
 
-                    b.Property<string>("GroupName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<DateTime>("EndTime")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsBooked")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("StartTime")
+                        .HasColumnType("datetime2");
 
                     b.HasKey("ID");
+
+                    b.HasIndex("AdvisorID");
+
+                    b.ToTable("AvailabilitySlots");
+                });
+
+            modelBuilder.Entity("StudentAdvisorSystem.Models.ProjectGroup", b =>
+                {
+                    b.Property<int>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ID"));
+
+                    b.Property<int?>("AdvisorID")
+                        .HasColumnType("int");
+
+                    b.Property<string>("GroupName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("ID");
+
+                    b.HasIndex("AdvisorID");
 
                     b.ToTable("ProjectGroups");
                 });
@@ -122,12 +162,28 @@ namespace StudentAdvisorSystem.Migrations
                     b.Property<int>("AssignmentID")
                         .HasColumnType("int");
 
+                    b.Property<string>("Feedback")
+                        .HasMaxLength(2000)
+                        .HasColumnType("nvarchar(2000)");
+
                     b.Property<string>("FileURL")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<bool>("IsLate")
                         .HasColumnType("bit");
+
+                    b.Property<string>("OriginalFileName")
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)");
+
+                    b.Property<string>("ReviewStatus")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("nvarchar(30)");
+
+                    b.Property<DateTime?>("ReviewedAt")
+                        .HasColumnType("datetime2");
 
                     b.Property<int>("StudentID")
                         .HasColumnType("int");
@@ -137,11 +193,14 @@ namespace StudentAdvisorSystem.Migrations
 
                     b.Property<string>("Version")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
 
                     b.HasKey("ID");
 
                     b.HasIndex("AssignmentID");
+
+                    b.HasIndex("StudentID");
 
                     b.ToTable("Submissions");
                 });
@@ -156,11 +215,13 @@ namespace StudentAdvisorSystem.Migrations
 
                     b.Property<string>("Email")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
 
                     b.Property<string>("FullName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<int?>("GroupID")
                         .HasColumnType("int");
@@ -169,16 +230,17 @@ namespace StudentAdvisorSystem.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int?>("ProjectGroupID")
-                        .HasColumnType("int");
-
                     b.Property<string>("Role")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
 
                     b.HasKey("ID");
 
-                    b.HasIndex("ProjectGroupID");
+                    b.HasIndex("Email")
+                        .IsUnique();
+
+                    b.HasIndex("GroupID");
 
                     b.ToTable("Users");
                 });
@@ -187,18 +249,50 @@ namespace StudentAdvisorSystem.Migrations
                 {
                     b.HasOne("StudentAdvisorSystem.Models.ProjectGroup", "ProjectGroup")
                         .WithMany("Appointments")
-                        .HasForeignKey("ProjectGroupID");
+                        .HasForeignKey("GroupID")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("StudentAdvisorSystem.Models.AvailabilitySlot", "Slot")
+                        .WithMany()
+                        .HasForeignKey("SlotID")
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.Navigation("ProjectGroup");
+
+                    b.Navigation("Slot");
                 });
 
             modelBuilder.Entity("StudentAdvisorSystem.Models.Assignment", b =>
                 {
                     b.HasOne("StudentAdvisorSystem.Models.ProjectGroup", "ProjectGroup")
                         .WithMany("Assignments")
-                        .HasForeignKey("ProjectGroupID");
+                        .HasForeignKey("GroupID")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.Navigation("ProjectGroup");
+                });
+
+            modelBuilder.Entity("StudentAdvisorSystem.Models.AvailabilitySlot", b =>
+                {
+                    b.HasOne("StudentAdvisorSystem.Models.User", "Advisor")
+                        .WithMany()
+                        .HasForeignKey("AdvisorID")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Advisor");
+                });
+
+            modelBuilder.Entity("StudentAdvisorSystem.Models.ProjectGroup", b =>
+                {
+                    b.HasOne("StudentAdvisorSystem.Models.User", "Advisor")
+                        .WithMany()
+                        .HasForeignKey("AdvisorID")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.Navigation("Advisor");
                 });
 
             modelBuilder.Entity("StudentAdvisorSystem.Models.Submission", b =>
@@ -209,14 +303,23 @@ namespace StudentAdvisorSystem.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.HasOne("StudentAdvisorSystem.Models.User", "Student")
+                        .WithMany()
+                        .HasForeignKey("StudentID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
                     b.Navigation("Assignment");
+
+                    b.Navigation("Student");
                 });
 
             modelBuilder.Entity("StudentAdvisorSystem.Models.User", b =>
                 {
                     b.HasOne("StudentAdvisorSystem.Models.ProjectGroup", "ProjectGroup")
                         .WithMany("Students")
-                        .HasForeignKey("ProjectGroupID");
+                        .HasForeignKey("GroupID")
+                        .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("ProjectGroup");
                 });

@@ -154,5 +154,56 @@ namespace StudentAdvisorSystem.Tests.Integration
             }));
             Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
         }
+
+        [Fact(DisplayName = "TC-I11 Appointment request -> advisor approval over HTTP books the slot")]
+        public async Task AppointmentFlow()
+        {
+            var slotId = _app.Query(db => db.AvailabilitySlots
+                .Where(s => s.Advisor!.Email == "mehmet.demir@sas.edu" && !s.IsBooked).Select(s => s.ID).First());
+
+            var student = await SignedIn(_app, "can.ozturk@sas.edu");
+            var page = await student.GetStringAsync("/Appointments");
+            Assert.Contains("Dr. Mehmet Demir", page);
+            var token = await TokenFrom(student, "/Appointments");
+            var request = await student.PostAsync("/Appointments/RequestSlot", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["slotId"] = slotId.ToString(),
+                ["topic"] = "Proposal feedback",
+                ["__RequestVerificationToken"] = token
+            }));
+            Assert.Equal(HttpStatusCode.Redirect, request.StatusCode);
+            var appointmentId = _app.Query(db => db.Appointments.Where(a => a.SlotID == slotId).Select(a => a.ID).First());
+
+            var advisor = await SignedIn(_app, "mehmet.demir@sas.edu");
+            var advisorToken = await TokenFrom(advisor, "/Appointments");
+            var decide = await advisor.PostAsync($"/Appointments/Decide/{appointmentId}", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["decision"] = "approve",
+                ["__RequestVerificationToken"] = advisorToken
+            }));
+            Assert.Equal(HttpStatusCode.Redirect, decide.StatusCode);
+            Assert.Equal(AppointmentStatus.Approved, _app.Query(db => db.Appointments.Find(appointmentId)!.Status));
+            Assert.True(_app.Query(db => db.AvailabilitySlots.Find(slotId)!.IsBooked));
+        }
+
+        [Fact(DisplayName = "TC-I12 Admin creates an account that can then log in")]
+        public async Task AdminCreatesUser()
+        {
+            var admin = await SignedIn(_app, "admin@sas.edu");
+            var token = await TokenFrom(admin, "/Admin/CreateUser");
+            var create = await admin.PostAsync("/Admin/CreateUser", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["FullName"] = "Deniz Kaya",
+                ["Email"] = "deniz.kaya.it@sas.edu",
+                ["Password"] = "Passw0rd!",
+                ["Role"] = "Advisor",
+                ["__RequestVerificationToken"] = token
+            }));
+            Assert.Equal(HttpStatusCode.Redirect, create.StatusCode);
+            Assert.Contains("deniz.kaya.it@sas.edu", await admin.GetStringAsync("/Admin/Users"));
+
+            var login = await LoginAsync(_app.Client(), "deniz.kaya.it@sas.edu");
+            Assert.Equal(HttpStatusCode.Redirect, login.StatusCode);
+        }
     }
 }
