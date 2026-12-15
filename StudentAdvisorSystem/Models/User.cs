@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 namespace StudentAdvisorSystem.Models
 {
@@ -7,23 +7,21 @@ namespace StudentAdvisorSystem.Models
         [Key]
         public int ID { get; set; }
 
-        [Required]
+        [Required, StringLength(100)]
         public string FullName { get; set; } = string.Empty;
 
-        [Required]
-        [EmailAddress]
+        [Required, EmailAddress, StringLength(150)]
         public string Email { get; set; } = string.Empty;
 
         [Required]
         public string PasswordHash { get; set; } = string.Empty;
 
-        [Required]
+        [Required, StringLength(20)]
         public string Role { get; set; } = string.Empty; // "Student", "Advisor", "Admin"
 
-        // Nullable int because an Advisor or Admin might not have a GroupID
+        // Only students belong to a project group; advisors and admins keep this null.
         public int? GroupID { get; set; }
 
-        // Navigation Property
         public ProjectGroup? ProjectGroup { get; set; }
     }
 }

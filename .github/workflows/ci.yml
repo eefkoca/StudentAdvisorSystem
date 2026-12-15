@@ -1,0 +1,117 @@
+name: CI - build, test, run
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-test-run:
+    runs-on: ubuntu-latest
+    services:
+      mssql:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env:
+          ACCEPT_EULA: "Y"
+          MSSQL_SA_PASSWORD: "CiTest#2026pw"
+        ports:
+          - 1433:1433
+    env:
+      DOTNET_NOLOGO: true
+      DOTNET_CLI_TELEMETRY_OPTOUT: true
+      RESULTS: ${{ github.workspace }}/ci-results
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Prepare results folder
+        run: |
+          mkdir -p "$RESULTS"
+          echo "commit: $GITHUB_SHA" > "$RESULTS/run-info.txt"
+          echo "branch: $GITHUB_REF_NAME" >> "$RESULTS/run-info.txt"
+          echo "run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$RESULTS/run-info.txt"
+          date -u +"started: %Y-%m-%dT%H:%M:%SZ" >> "$RESULTS/run-info.txt"
+          dotnet --info > "$RESULTS/dotnet-info.txt"
+
+      - name: Build
+        id: build
+        run: |
+          set -o pipefail
+          dotnet build StudentAdvisorSystem.sln -c Release 2>&1 | tee "$RESULTS/build.log"
+
+      - name: Generate EF Core migration when the model changed
+        id: migration
+        if: steps.build.outcome == 'success'
+        run: |
+          set -o pipefail
+          dotnet tool install --global dotnet-ef --version 8.0.11
+          cd StudentAdvisorSystem
+          if ! ls Migrations/*_DomainModelCompletion.cs >/dev/null 2>&1; then
+            dotnet ef migrations add DomainModelCompletion 2>&1 | tee "$RESULTS/migration.log"
+            mkdir -p "$RESULTS/generated-migrations"
+            cp Migrations/*DomainModelCompletion* Migrations/ApplicationDbContextModelSnapshot.cs "$RESULTS/generated-migrations/"
+            cd .. && dotnet build StudentAdvisorSystem.sln -c Release 2>&1 | tail -5
+          fi
+          cd "$GITHUB_WORKSPACE/StudentAdvisorSystem"
+          dotnet ef migrations list --no-build --configuration Release 2>&1 | tee "$RESULTS/migrations-list.txt" || true
+
+      - name: Unit and integration tests (with coverage)
+        id: tests
+        if: steps.build.outcome == 'success'
+        run: |
+          set -o pipefail
+          dotnet test StudentAdvisorSystem.sln -c Release --no-build \
+            --logger "trx;LogFileName=tests.trx" \
+            --logger "console;verbosity=normal" \
+            --collect:"XPlat Code Coverage" \
+            --results-directory "$RESULTS/tests" 2>&1 | tee "$RESULTS/test.log"
+
+      - name: Coverage report
+        if: always() && steps.tests.outcome != 'skipped'
+        run: |
+          dotnet tool install --global dotnet-reportgenerator-globaltool --version 5.3.11
+          reportgenerator -reports:"$RESULTS/tests/*/coverage.cobertura.xml" -targetdir:"$RESULTS/coverage" \
+            -reporttypes:"TextSummary;Html;MarkdownSummaryGithub" \
+            -classfilters:"-StudentAdvisorSystem.Migrations.*;-AspNetCoreGeneratedDocument.*" || true
+          cat "$RESULTS/coverage/Summary.txt" || true
+
+      - name: Run the application on SQL Server 2022 and execute browser E2E scenarios
+        id: e2e
+        if: always() && steps.build.outcome == 'success'
+        env:
+          ASPNETCORE_ENVIRONMENT: Development
+          ConnectionStrings__DefaultConnection: "Server=localhost,1433;Database=StudentAdvisorDB;User Id=sa;Password=CiTest#2026pw;TrustServerCertificate=True"
+        run: |
+          for i in $(seq 1 30); do nc -z localhost 1433 && break; sleep 2; done
+          sleep 10
+          dotnet run --no-build -c Release --project StudentAdvisorSystem --urls http://localhost:5092 > "$RESULTS/app.log" 2>&1 &
+          for i in $(seq 1 60); do curl -s -o /dev/null http://localhost:5092/Account/Login && break; sleep 2; done
+          curl -s -o /dev/null -w "login page HTTP %{http_code}\n" http://localhost:5092/Account/Login | tee "$RESULTS/smoke.txt"
+          python -m pip install --quiet playwright==1.48.0
+          python -m playwright install --with-deps chromium > /dev/null
+          python e2e/e2e_flow.py --base-url http://localhost:5092 --out "$RESULTS/e2e"
+
+      - name: Publish results to the ci-results branch
+        if: always()
+        run: |
+          date -u +"finished: %Y-%m-%dT%H:%M:%SZ" >> "$RESULTS/run-info.txt"
+          echo "build: ${{ steps.build.outcome }}" >> "$RESULTS/run-info.txt"
+          echo "tests: ${{ steps.tests.outcome }}" >> "$RESULTS/run-info.txt"
+          echo "e2e: ${{ steps.e2e.outcome }}" >> "$RESULTS/run-info.txt"
+          cd "$RESULTS"
+          git init -q -b ci-results
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "CI results for $GITHUB_SHA"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ci-results
+
+      - name: Fail the job if a stage failed
+        if: always()
+        run: |
+          test "${{ steps.build.outcome }}" = "success"
+          test "${{ steps.tests.outcome }}" = "success"
+          test "${{ steps.e2e.outcome }}" = "success"

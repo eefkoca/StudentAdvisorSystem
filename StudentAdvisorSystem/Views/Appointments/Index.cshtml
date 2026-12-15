@@ -1,0 +1,59 @@
+@model AppointmentsViewModel
+@{
+    ViewData["Title"] = "Appointments";
+}
+<h1 class="h3 mb-3">Appointments</h1>
+
+@if (Model.IsStudent)
+{
+    <div class="card mb-4">
+        <div class="card-header">Request a meeting @(Model.AdvisorName != null ? "with " + Model.AdvisorName : "")</div>
+        <div class="card-body">
+            @if (!Model.FreeSlots.Any())
+            {
+                <p class="text-muted mb-0">Your advisor has no free slots at the moment.</p>
+            }
+            else
+            {
+                <form asp-action="RequestSlot" method="post" class="row g-2">
+                    <div class="col-md-5"><select name="slotId" class="form-select">
+                        @foreach (var s in Model.FreeSlots)
+                        {
+                            <option value="@s.ID">@s.StartTime.ToString("dd MMM yyyy HH:mm") - @s.EndTime.ToString("HH:mm")</option>
+                        }
+                    </select></div>
+                    <div class="col-md-5"><input name="topic" class="form-control" placeholder="Topic (optional)" /></div>
+                    <div class="col-md-2"><button type="submit" class="btn btn-primary w-100">Request</button></div>
+                </form>
+            }
+        </div>
+    </div>
+}
+
+<table class="table align-middle">
+    <thead><tr><th>Date</th><th>Group</th><th>Topic</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var a in Model.Appointments)
+        {
+            <tr>
+                <td>@a.AppointmentDate.ToString("dd MMM yyyy HH:mm")</td>
+                <td>@(Model.GroupNames.TryGetValue(a.GroupID, out var g) ? g : "-")</td>
+                <td>@a.Topic</td>
+                <td><span class="badge @(a.Status == AppointmentStatus.Approved ? "bg-success" : a.Status == AppointmentStatus.Pending ? "bg-secondary" : "bg-danger")">@a.Status</span></td>
+                <td>
+                    @if (Model.IsAdvisor && a.Status == AppointmentStatus.Pending)
+                    {
+                        <form asp-action="Decide" asp-route-id="@a.ID" method="post" class="d-flex gap-1">
+                            <button name="decision" value="approve" class="btn btn-sm btn-success" type="submit">Approve</button>
+                            <button name="decision" value="reject" class="btn btn-sm btn-outline-danger" type="submit">Reject</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+        @if (!Model.Appointments.Any())
+        {
+            <tr><td colspan="5" class="text-muted">No appointments yet.</td></tr>
+        }
+    </tbody>
+</table>

@@ -1,8 +1,75 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@model DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
 }
+<h1 class="h3 mb-4">Welcome, @Model.User.FullName</h1>
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+@if (Model.User.Role == Roles.Student)
+{
+    <div class="row g-3">
+        <div class="col-md-5">
+            <div class="card h-100">
+                <div class="card-header">My project group</div>
+                <div class="card-body">
+                    @if (Model.Group == null)
+                    {
+                        <p class="text-muted mb-0">You are not in a project group yet. Ask the admin to add you to one.</p>
+                    }
+                    else
+                    {
+                        <h2 class="h5">@Model.Group.GroupName</h2>
+                        <p class="mb-1"><strong>Advisor:</strong> @(Model.AdvisorName ?? "not assigned yet")</p>
+                        <p class="mb-1"><strong>Members:</strong> @string.Join(", ", Model.Group.Students.Select(s => s.FullName))</p>
+                        <p class="mb-0"><strong>Pending appointment requests:</strong> @Model.PendingAppointments</p>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7">
+            <div class="card h-100">
+                <div class="card-header">Open tasks</div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var a in Model.UpcomingAssignments)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            <a asp-controller="Assignments" asp-action="Details" asp-route-id="@a.ID">@a.Title</a>
+                            <span><span class="badge bg-secondary">@a.Status</span> due @a.DueDate.ToString("dd MMM yyyy HH:mm")</span>
+                        </li>
+                    }
+                    @if (!Model.UpcomingAssignments.Any())
+                    {
+                        <li class="list-group-item text-muted">No open tasks.</li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+}
+else if (Model.User.Role == Roles.Advisor)
+{
+    <div class="row g-3 mb-3">
+        <div class="col-md-4"><div class="card text-center"><div class="card-body"><div class="display-6">@Model.AdvisedGroups.Count</div>groups</div></div></div>
+        <div class="col-md-4"><div class="card text-center"><div class="card-body"><div class="display-6">@Model.PendingReviews</div>submissions to review</div></div></div>
+        <div class="col-md-4"><div class="card text-center"><div class="card-body"><div class="display-6">@Model.PendingAppointments</div>appointment requests</div></div></div>
+    </div>
+    <div class="card">
+        <div class="card-header">My groups</div>
+        <ul class="list-group list-group-flush">
+            @foreach (var g in Model.AdvisedGroups)
+            {
+                <li class="list-group-item"><strong>@g.GroupName</strong> - @string.Join(", ", g.Students.Select(s => s.FullName))</li>
+            }
+            @if (!Model.AdvisedGroups.Any())
+            {
+                <li class="list-group-item text-muted">No groups are assigned to you yet.</li>
+            }
+        </ul>
+    </div>
+}
+else
+{
+    <div class="row g-3">
+        <div class="col-md-6"><div class="card text-center"><div class="card-body"><div class="display-6">@Model.UserCount</div><a asp-controller="Admin" asp-action="Users">users</a></div></div></div>
+        <div class="col-md-6"><div class="card text-center"><div class="card-body"><div class="display-6">@Model.GroupCount</div><a asp-controller="Admin" asp-action="Groups">project groups</a></div></div></div>
+    </div>
+}

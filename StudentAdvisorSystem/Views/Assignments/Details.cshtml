@@ -1,0 +1,65 @@
+@model AssignmentDetailsViewModel
+@{
+    ViewData["Title"] = Model.Assignment.Title;
+    var a = Model.Assignment;
+}
+<h1 class="h3">@a.Title</h1>
+<p class="text-muted">@a.ProjectGroup?.GroupName - deadline @a.DueDate.ToString("dd MMM yyyy HH:mm") - <span class="badge bg-secondary">@a.Status</span></p>
+@if (!string.IsNullOrEmpty(a.Description))
+{
+    <p>@a.Description</p>
+}
+
+@if (Model.CanSubmit)
+{
+    <div class="card mb-4">
+        <div class="card-header">Upload a deliverable</div>
+        <div class="card-body">
+            <form asp-action="Submit" asp-route-id="@a.ID" method="post" enctype="multipart/form-data" class="row g-2">
+                <div class="col"><input type="file" name="file" class="form-control" accept=".pdf,.docx,.pptx,.zip" /></div>
+                <div class="col-auto"><button type="submit" class="btn btn-primary">Upload</button></div>
+            </form>
+            <small class="text-muted">PDF, DOCX, PPTX or ZIP, at most 10 MB. Files uploaded after the deadline are marked as late.</small>
+        </div>
+    </div>
+}
+
+<h2 class="h5">Submissions</h2>
+<table class="table align-middle">
+    <thead><tr><th>Version</th><th>File</th><th>By</th><th>Date</th><th>Review</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var s in Model.Submissions)
+        {
+            <tr>
+                <td>@s.Version @if (s.IsLate) { <span class="badge bg-warning text-dark">late</span> }</td>
+                <td><a asp-action="Download" asp-route-submissionId="@s.ID">@(s.OriginalFileName ?? s.FileURL)</a></td>
+                <td>@(Model.StudentNames.TryGetValue(s.StudentID, out var n) ? n : "-")</td>
+                <td>@s.SubmissionDate.ToString("dd MMM yyyy HH:mm")</td>
+                <td>
+                    <span class="badge @(s.ReviewStatus == ReviewStatus.Approved ? "bg-success" : s.ReviewStatus == ReviewStatus.Pending ? "bg-secondary" : "bg-danger")">@s.ReviewStatus</span>
+                    @if (!string.IsNullOrEmpty(s.Feedback))
+                    {
+                        <div class="small text-muted">@s.Feedback</div>
+                    }
+                </td>
+                <td>
+                    @if (Model.CanReview && s.ReviewStatus == ReviewStatus.Pending)
+                    {
+                        <form asp-action="Review" method="post" class="d-flex gap-1">
+                            <input type="hidden" name="submissionId" value="@s.ID" />
+                            <input type="hidden" name="assignmentId" value="@a.ID" />
+                            <input name="feedback" class="form-control form-control-sm" placeholder="Feedback" />
+                            <button name="decision" value="approve" class="btn btn-sm btn-success" type="submit">Approve</button>
+                            <button name="decision" value="revise" class="btn btn-sm btn-outline-danger" type="submit">Request revision</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+        @if (!Model.Submissions.Any())
+        {
+            <tr><td colspan="6" class="text-muted">No submissions yet.</td></tr>
+        }
+    </tbody>
+</table>
+<a asp-action="Index" class="btn btn-link px-0">Back to tasks</a>

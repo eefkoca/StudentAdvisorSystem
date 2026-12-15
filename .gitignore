@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Student Advisor System runtime data
+App_Data/
+*.db
+*.db-shm
+*.db-wal

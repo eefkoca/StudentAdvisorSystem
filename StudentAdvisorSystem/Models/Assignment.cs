@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 namespace StudentAdvisorSystem.Models
 {
@@ -11,18 +11,18 @@ namespace StudentAdvisorSystem.Models
 
         public int GroupID { get; set; }
 
-        [Required]
+        [Required, StringLength(150)]
         public string Title { get; set; } = string.Empty;
 
+        [StringLength(2000)]
         public string? Description { get; set; }
 
         [Required]
         public DateTime DueDate { get; set; }
 
-        [Required]
-        public string Status { get; set; } = "To Do"; // "To Do", "In Progress", "In Review", "Done"
+        [Required, StringLength(20)]
+        public string Status { get; set; } = AssignmentStatus.ToDo; // "To Do", "In Progress", "In Review", "Done"
 
-        // Navigation Properties
         public ProjectGroup? ProjectGroup { get; set; }
         public ICollection<Submission> Submissions { get; set; } = new List<Submission>();
     }

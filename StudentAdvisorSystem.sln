@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37806.7 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentAdvisorSystem", "StudentAdvisorSystem\StudentAdvisorSystem.csproj", "{A1AE7305-2F76-45B6-A522-A3234D302E58}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentAdvisorSystem.Tests", "StudentAdvisorSystem.Tests\StudentAdvisorSystem.Tests.csproj", "{5B7C1E2A-9D4F-4C3B-8A61-2E7F0D9C4B13}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A1AE7305-2F76-45B6-A522-A3234D302E58}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A1AE7305-2F76-45B6-A522-A3234D302E58}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A1AE7305-2F76-45B6-A522-A3234D302E58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B7C1E2A-9D4F-4C3B-8A61-2E7F0D9C4B13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B7C1E2A-9D4F-4C3B-8A61-2E7F0D9C4B13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B7C1E2A-9D4F-4C3B-8A61-2E7F0D9C4B13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B7C1E2A-9D4F-4C3B-8A61-2E7F0D9C4B13}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

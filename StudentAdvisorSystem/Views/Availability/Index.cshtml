@@ -1,0 +1,32 @@
+@model SlotViewModel
+@{
+    ViewData["Title"] = "My available hours";
+}
+<h1 class="h3 mb-3">My available hours</h1>
+<form asp-action="Create" method="post" class="row g-2 mb-4">
+    <div class="col-auto"><label asp-for="StartTime" class="form-label"></label><input asp-for="StartTime" class="form-control" /></div>
+    <div class="col-auto"><label asp-for="EndTime" class="form-label"></label><input asp-for="EndTime" class="form-control" /></div>
+    <div class="col-auto align-self-end"><button type="submit" class="btn btn-primary">Add slot</button></div>
+</form>
+<table class="table align-middle">
+    <thead><tr><th>Start</th><th>End</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var s in Model.Slots)
+        {
+            <tr>
+                <td>@s.StartTime.ToString("dd MMM yyyy HH:mm")</td>
+                <td>@s.EndTime.ToString("HH:mm")</td>
+                <td>@(s.IsBooked ? "Booked" : "Free")</td>
+                <td>
+                    <form asp-action="Delete" asp-route-id="@s.ID" method="post">
+                        <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        @if (!Model.Slots.Any())
+        {
+            <tr><td colspan="4" class="text-muted">No slots defined.</td></tr>
+        }
+    </tbody>
+</table>

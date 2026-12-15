@@ -1,0 +1,30 @@
+@model List<Assignment>
+@{
+    ViewData["Title"] = "Tasks";
+    var role = (string)ViewBag.Role;
+}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Tasks</h1>
+    @if (role == Roles.Advisor)
+    {
+        <a asp-action="Create" class="btn btn-primary">Assign new task</a>
+    }
+</div>
+<table class="table table-hover align-middle">
+    <thead><tr><th>Title</th><th>Group</th><th>Deadline</th><th>Status</th></tr></thead>
+    <tbody>
+        @foreach (var a in Model)
+        {
+            <tr>
+                <td><a asp-action="Details" asp-route-id="@a.ID">@a.Title</a></td>
+                <td>@a.ProjectGroup?.GroupName</td>
+                <td>@a.DueDate.ToString("dd MMM yyyy HH:mm")</td>
+                <td><span class="badge bg-secondary">@a.Status</span></td>
+            </tr>
+        }
+        @if (!Model.Any())
+        {
+            <tr><td colspan="4" class="text-muted">No tasks yet.</td></tr>
+        }
+    </tbody>
+</table>

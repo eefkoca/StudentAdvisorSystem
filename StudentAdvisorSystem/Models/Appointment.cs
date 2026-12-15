@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 namespace StudentAdvisorSystem.Models
 {
@@ -11,13 +11,20 @@ namespace StudentAdvisorSystem.Models
 
         public int GroupID { get; set; }
 
+        public int? SlotID { get; set; }
+
+        public int? RequestedByID { get; set; }
+
         [Required]
         public DateTime AppointmentDate { get; set; }
 
-        [Required]
-        public string Status { get; set; } = "Pending"; // "Pending", "Approved", "Rejected"
+        [StringLength(300)]
+        public string? Topic { get; set; }
 
-        // Navigation Property
+        [Required, StringLength(20)]
+        public string Status { get; set; } = AppointmentStatus.Pending; // "Pending", "Approved", "Rejected"
+
         public ProjectGroup? ProjectGroup { get; set; }
+        public AvailabilitySlot? Slot { get; set; }
     }
 }
