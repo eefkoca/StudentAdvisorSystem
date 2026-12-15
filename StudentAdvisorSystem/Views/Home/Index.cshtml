@@ -13,7 +13,20 @@
                 <div class="card-body">
                     @if (Model.Group == null)
                     {
-                        <p class="text-muted mb-0">You are not in a project group yet. Ask the admin to add you to one.</p>
+                        <p class="text-muted">You are not in a project group yet. Create one (at most @ProjectGroup.MaxStudents students) or ask the admin to add you.</p>
+                        <form asp-action="CreateMyGroup" method="post">
+                            <div class="mb-2"><input name="groupName" class="form-control" placeholder="Group name" /></div>
+                            <div class="mb-2">
+                                <select name="partnerId" class="form-select">
+                                    <option value="">No partner yet</option>
+                                    @foreach (var s in Model.FreeStudents)
+                                    {
+                                        <option value="@s.ID">@s.FullName</option>
+                                    }
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Create my group</button>
+                        </form>
                     }
                     else
                     {

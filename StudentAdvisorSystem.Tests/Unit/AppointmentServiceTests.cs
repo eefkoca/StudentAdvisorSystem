@@ -161,5 +161,16 @@ namespace StudentAdvisorSystem.Tests.Unit
             await t.Appointments.RequestAsync(t.Student1.ID, slot.ID, null);
             Assert.False((await t.Appointments.DeleteSlotAsync(t.AdvisorA.ID, slot.ID)).Succeeded);
         }
+
+        [Fact(DisplayName = "TC-P17 A request whose slot time has already passed cannot be approved")]
+        public async Task ApprovePastSlot()
+        {
+            using var t = new TestDb();
+            var slot = t.AddSlot(t.AdvisorA, t.Clock.Now.AddHours(1), t.Clock.Now.AddHours(2));
+            var a = (await t.Appointments.RequestAsync(t.Student1.ID, slot.ID, null)).Value!;
+            t.Clock.Now = t.Clock.Now.AddHours(3); // the advisor reacts after the meeting time
+            Assert.False((await t.Appointments.DecideAsync(t.AdvisorA.ID, a.ID, true)).Succeeded);
+            Assert.False(slot.IsBooked);
+        }
     }
 }

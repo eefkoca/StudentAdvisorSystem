@@ -4,13 +4,16 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using StudentAdvisorSystem.Data;
 using StudentAdvisorSystem.Models;
+using StudentAdvisorSystem.Services;
 using StudentAdvisorSystem.ViewModels;
 
 namespace StudentAdvisorSystem.Controllers
 {
     public class HomeController : AppController
     {
-        public HomeController(ApplicationDbContext db) : base(db) { }
+        private readonly GroupService _groups;
+
+        public HomeController(ApplicationDbContext db, GroupService groups) : base(db) => _groups = groups;
 
         public async Task<IActionResult> Index()
         {
@@ -20,7 +23,13 @@ namespace StudentAdvisorSystem.Controllers
 
             var model = new DashboardViewModel { User = user };
 
-            if (user.Role == Roles.Student && user.GroupID != null)
+            if (user.Role == Roles.Student && user.GroupID == null)
+            {
+                model.FreeStudents = await Db.Users
+                    .Where(u => u.Role == Roles.Student && u.GroupID == null && u.ID != user.ID)
+                    .OrderBy(u => u.FullName).ToListAsync();
+            }
+            else if (user.Role == Roles.Student)
             {
                 model.Group = await Db.ProjectGroups.Include(g => g.Students).Include(g => g.Advisor)
                     .SingleOrDefaultAsync(g => g.ID == user.GroupID);
@@ -47,6 +56,14 @@ namespace StudentAdvisorSystem.Controllers
             }
 
             return View(model);
+        }
+
+        [HttpPost, Authorize(Roles = Roles.Student), ValidateAntiForgeryToken]
+        public async Task<IActionResult> CreateMyGroup(string? groupName, int? partnerId)
+        {
+            var result = await _groups.CreateOwnGroupAsync(User.GetUserId(), groupName, partnerId);
+            Flash(result, "Your project group was created.");
+            return RedirectToAction(nameof(Index));
         }
 
         [AllowAnonymous]

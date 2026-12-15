@@ -74,5 +74,37 @@ namespace StudentAdvisorSystem.Services
             await _db.SaveChangesAsync();
             return ServiceResult.Ok();
         }
+
+        // FR (SVTP-7): a student creates his/her own project group, optionally with one partner.
+        public async Task<ServiceResult<ProjectGroup>> CreateOwnGroupAsync(int studentId, string? groupName, int? partnerId)
+        {
+            var student = await _db.Users.FindAsync(studentId);
+            if (student == null || student.Role != Roles.Student)
+                return ServiceResult<ProjectGroup>.Fail("Only students can create their own group.");
+            if (student.GroupID != null)
+                return ServiceResult<ProjectGroup>.Fail("You already belong to a project group.");
+            if (partnerId == studentId)
+                return ServiceResult<ProjectGroup>.Fail("You cannot add yourself as a partner.");
+
+            User? partner = null;
+            if (partnerId != null)
+            {
+                partner = await _db.Users.FindAsync(partnerId.Value);
+                if (partner == null || partner.Role != Roles.Student)
+                    return ServiceResult<ProjectGroup>.Fail("The selected partner is not a student.");
+                if (partner.GroupID != null)
+                    return ServiceResult<ProjectGroup>.Fail("The selected partner already belongs to another group.");
+            }
+
+            var created = await CreateGroupAsync(groupName);
+            if (!created.Succeeded)
+                return created;
+
+            student.GroupID = created.Value!.ID;
+            if (partner != null)
+                partner.GroupID = created.Value.ID;
+            await _db.SaveChangesAsync();
+            return created;
+        }
     }
 }

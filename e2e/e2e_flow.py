@@ -197,6 +197,18 @@ def run_scenarios(page, base, rec, pdf, exe):
     msg = flash(page)
     rec.check(page, "E2E-13", "Admin creates a new student account", "'User Deniz Kaya was created.' and the user is listed",
               "Deniz Kaya was created" in msg and "deniz.kaya@sas.edu" in page.inner_text("main"), msg)
+    logout(page)
+
+    # E2E-14 a student without a group creates a group with a partner (SVTP-7)
+    login(page, base, "elif.sahin@sas.edu")
+    page.fill("input[name=groupName]", "Group C - Campus Events")
+    page.select_option("select[name=partnerId]", label="Deniz Kaya")
+    page.click("button:has-text('Create my group')")
+    page.wait_for_load_state("networkidle")
+    msg = flash(page)
+    body = page.inner_text("main")
+    rec.check(page, "E2E-14", "Student creates her own group with a partner", "'Your project group was created.'; dashboard lists both members",
+              "group was created" in msg and "Deniz Kaya" in body and "Elif Sahin" in body, msg)
 
 
 def main():

@@ -89,12 +89,13 @@ namespace StudentAdvisorSystem.Tests.Unit
             Assert.True(r.Value!.IsLate);
         }
 
-        [Fact(DisplayName = "TC-S04 A second upload becomes V2")]
+        [Fact(DisplayName = "TC-S04 A second upload after a revision request becomes V2")]
         public async Task SecondVersion()
         {
             using var t = new TestDb();
             var a = t.AddAssignment(t.GroupA, t.Clock.Now.AddDays(1));
-            await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "v1.pdf", 100);
+            var v1 = (await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "v1.pdf", 100)).Value!;
+            await t.Assignments.ReviewAsync(t.AdvisorA.ID, v1.ID, false, "fix");
             var r = await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "v2.pdf", 100);
             Assert.Equal("V2", r.Value!.Version);
         }
@@ -140,6 +141,17 @@ namespace StudentAdvisorSystem.Tests.Unit
             using var t = new TestDb();
             var a = t.AddAssignment(t.GroupA, t.Clock.Now.AddDays(1), AssignmentStatus.Done);
             Assert.False((await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "a.pdf", 100)).Succeeded);
+        }
+
+        [Fact(DisplayName = "TC-S09 A new upload while the previous version is still waiting for review is rejected")]
+        public async Task UploadWhilePendingReview()
+        {
+            using var t = new TestDb();
+            var a = t.AddAssignment(t.GroupA, t.Clock.Now.AddDays(1));
+            await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "v1.pdf", 100);
+            var second = await t.Assignments.SubmitAsync(t.Student1.ID, a.ID, TestDb.File(), "v2.pdf", 100);
+            Assert.False(second.Succeeded);
+            Assert.Equal(1, t.Db.Submissions.Count(s => s.AssignmentID == a.ID));
         }
 
         // ---- FR-06 review (decision table) ----

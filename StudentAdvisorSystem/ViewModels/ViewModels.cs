@@ -85,6 +85,7 @@ namespace StudentAdvisorSystem.ViewModels
         public List<Assignment> UpcomingAssignments { get; set; } = new();
         public int PendingReviews { get; set; }
         public int PendingAppointments { get; set; }
+        public List<User> FreeStudents { get; set; } = new();
         public int UserCount { get; set; }
         public int GroupCount { get; set; }
     }

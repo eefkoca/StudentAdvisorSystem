@@ -56,7 +56,7 @@ namespace StudentAdvisorSystem.Controllers
         }
 
         [HttpPost, ValidateAntiForgeryToken]
-        public async Task<IActionResult> CreateGroup(string groupName)
+        public async Task<IActionResult> CreateGroup(string? groupName)
         {
             Flash(await _groups.CreateGroupAsync(groupName), "Group created.");
             return RedirectToAction(nameof(Groups));

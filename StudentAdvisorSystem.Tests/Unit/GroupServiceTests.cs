@@ -81,5 +81,31 @@ namespace StudentAdvisorSystem.Tests.Unit
             Assert.True((await t.Groups.RemoveStudentAsync(t.GroupA.ID, t.Student2.ID)).Succeeded);
             Assert.True((await t.Groups.AddStudentAsync(t.GroupA.ID, t.Student4.ID)).Succeeded);
         }
+
+        [Fact(DisplayName = "TC-G10 A student without a group creates a group with a partner (SVTP-7)")]
+        public async Task StudentCreatesOwnGroup()
+        {
+            using var t = new TestDb();
+            var r = await t.Groups.CreateOwnGroupAsync(t.Student2.ID, "Group C", t.Student4.ID);
+            Assert.True(r.Succeeded, r.Error);
+            Assert.Equal(r.Value!.ID, t.Student2.GroupID);
+            Assert.Equal(r.Value.ID, t.Student4.GroupID);
+        }
+
+        [Fact(DisplayName = "TC-G11 A student who already has a group cannot create another one")]
+        public async Task StudentWithGroupCannotCreate()
+        {
+            using var t = new TestDb();
+            Assert.False((await t.Groups.CreateOwnGroupAsync(t.Student1.ID, "Group C", null)).Succeeded);
+        }
+
+        [Fact(DisplayName = "TC-G12 A partner who already belongs to a group is rejected and no group is created")]
+        public async Task PartnerInOtherGroup()
+        {
+            using var t = new TestDb();
+            Assert.False((await t.Groups.CreateOwnGroupAsync(t.Student2.ID, "Group C", t.Student3.ID)).Succeeded);
+            Assert.Equal(2, t.Db.ProjectGroups.Count());
+            Assert.Null(t.Student2.GroupID);
+        }
     }
 }

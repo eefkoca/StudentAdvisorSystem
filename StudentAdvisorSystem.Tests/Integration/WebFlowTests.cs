@@ -205,5 +205,31 @@ namespace StudentAdvisorSystem.Tests.Integration
             var login = await LoginAsync(_app.Client(), "deniz.kaya.it@sas.edu");
             Assert.Equal(HttpStatusCode.Redirect, login.StatusCode);
         }
+
+        [Fact(DisplayName = "TC-I13 Advisor adds and deletes available hours over HTTP; students cannot open the page")]
+        public async Task AvailabilityPages()
+        {
+            var advisor = await SignedIn(_app, "ayse.yilmaz@sas.edu");
+            var token = await TokenFrom(advisor, "/Availability");
+            var start = DateTime.Today.AddDays(30).AddHours(9);
+            var add = await advisor.PostAsync("/Availability/Create", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["StartTime"] = start.ToString("yyyy-MM-ddTHH:mm"),
+                ["EndTime"] = start.AddHours(1).ToString("yyyy-MM-ddTHH:mm"),
+                ["__RequestVerificationToken"] = token
+            }));
+            Assert.Equal(HttpStatusCode.Redirect, add.StatusCode);
+            var slotId = _app.Query(db => db.AvailabilitySlots.Where(s => s.StartTime == start).Select(s => s.ID).Single());
+
+            var delete = await advisor.PostAsync($"/Availability/Delete/{slotId}", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["__RequestVerificationToken"] = await TokenFrom(advisor, "/Availability")
+            }));
+            Assert.Equal(HttpStatusCode.Redirect, delete.StatusCode);
+            Assert.False(_app.Query(db => db.AvailabilitySlots.Any(s => s.ID == slotId)));
+
+            var student = await SignedIn(_app, "efe.koca@sas.edu");
+            Assert.Contains("/Account/AccessDenied", (await student.GetAsync("/Availability")).Headers.Location!.ToString());
+        }
     }
 }
