@@ -1,0 +1,992 @@
+Test run for /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll (.NETCoreApp,Version=v8.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.11]   Discovering: StudentAdvisorSystem.Tests
+[xUnit.net 00:00:00.15]   Discovered:  StudentAdvisorSystem.Tests
+[xUnit.net 00:00:00.15]   Starting:    StudentAdvisorSystem.Tests
+  Passed TC-U05 Empty e-mail or password is rejected(email: null, password: "x") [1 s]
+  Passed TC-P01 Slot starting in the past is rejected [1 s]
+  Passed TC-G03 Adding a 3rd student is rejected [1 s]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "report.DOCX", expected: True) [690 ms]
+  Passed TC-U05 Empty e-mail or password is rejected(email: "s1@test.edu", password: "") [350 ms]
+  Passed TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 240, expected: True) [354 ms]
+  Passed TC-G08 Empty or duplicate group name is rejected(name: "   ") [434 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "slides.pptx", expected: True) [472 ms]
+  Passed TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 241, expected: False) [425 ms]
+  Passed TC-U05 Empty e-mail or password is rejected(email: "", password: "x") [482 ms]
+  Passed TC-G08 Empty or duplicate group name is rejected(name: "") [378 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "notes.txt", expected: False) [436 ms]
+  Passed TC-P15 Another advisor cannot decide on the request [429 ms]
+  Passed TC-U09 Unknown role or invalid e-mail is rejected(email: "x@test.edu", role: "Teacher") [379 ms]
+  Passed TC-G08 Empty or duplicate group name is rejected(name: "Group A") [376 ms]
+  Passed TC-U09 Unknown role or invalid e-mail is rejected(email: "not-an-email", role: "Student") [364 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "virus.exe", expected: False) [483 ms]
+  Passed TC-P04 Overlapping slot is rejected [500 ms]
+  Passed TC-G09 Removing a student frees a place in the group [399 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "code.zip", expected: True) [413 ms]
+  Passed TC-U02 Wrong password is rejected [446 ms]
+  Passed TC-P13 A student without a group cannot request an appointment [424 ms]
+  Passed TC-G07 Assigning a student as advisor is rejected [460 ms]
+  Passed TC-U03 Unknown e-mail is rejected [375 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "report.pdf", expected: True) [399 ms]
+  Passed TC-G11 A student who already has a group cannot create another one [382 ms]
+  Passed TC-P10 Approved or rejected requests cannot be decided again [504 ms]
+  Passed TC-U08 Duplicate e-mail is rejected regardless of case [376 ms]
+  Passed TC-S06 File type partitions (allowed vs. rejected extensions)(name: "noextension", expected: False) [378 ms]
+  Passed TC-G04 A student who is already in another group cannot be added [383 ms]
+  Passed TC-P11 A booked slot cannot be requested [432 ms]
+  Passed TC-R06 After a revision request the student can upload V2 [436 ms]
+  Passed TC-U04 Login e-mail is case-insensitive and trimmed(email: "S1@TEST.EDU") [453 ms]
+  Passed TC-G12 A partner who already belongs to a group is rejected and no group is created [382 ms]
+  Passed TC-P08 Pending -> Approved books the slot and rejects competing requests [481 ms]
+  Passed TC-A05 Title length boundaries (0, 150, 151 characters)(length: 151, expected: False) [378 ms]
+  Passed TC-U04 Login e-mail is case-insensitive and trimmed(email: "  s1@test.edu ") [436 ms]
+  Passed TC-G01 Adding the 1st student to an empty group succeeds [389 ms]
+  Passed TC-P09 Pending -> Rejected keeps the slot free [396 ms]
+  Passed TC-A05 Title length boundaries (0, 150, 151 characters)(length: 0, expected: False) [384 ms]
+  Passed TC-U07 Password of 8 characters is accepted (boundary) [457 ms]
+  Passed TC-G02 Adding the 2nd student (capacity boundary) succeeds [388 ms]
+  Passed TC-P05 Adjacent slot (end = next start) is accepted (boundary) [366 ms]
+  Passed TC-A05 Title length boundaries (0, 150, 151 characters)(length: 150, expected: True) [409 ms]
+  Passed TC-G05 An advisor cannot be added as a group member [371 ms]
+  Passed TC-U06 Password of 7 characters is rejected (boundary) [447 ms]
+  Passed TC-P02 End time equal to start time is rejected (boundary) [375 ms]
+  Passed TC-R02 Request revision with feedback -> Revision Requested, task In Progress [370 ms]
+  Passed TC-G06 Assigning an advisor to a group succeeds [375 ms]
+  Passed TC-P06 Students cannot define available hours [367 ms]
+  Passed TC-U01 Valid e-mail and password log the user in [491 ms]
+  Passed TC-R04 Another group's advisor cannot review the submission [367 ms]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      PRAGMA journal_mode = 'wal';
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Appointments" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Appointments" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "GroupID" INTEGER NOT NULL,
+          "SlotID" INTEGER NULL,
+          "RequestedByID" INTEGER NULL,
+          "AppointmentDate" TEXT NOT NULL,
+          "Topic" TEXT NULL,
+          "Status" TEXT NOT NULL,
+          CONSTRAINT "FK_Appointments_AvailabilitySlots_SlotID" FOREIGN KEY ("SlotID") REFERENCES "AvailabilitySlots" ("ID") ON DELETE RESTRICT,
+          CONSTRAINT "FK_Appointments_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Assignments" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Assignments" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "GroupID" INTEGER NOT NULL,
+          "Title" TEXT NOT NULL,
+          "Description" TEXT NULL,
+          "DueDate" TEXT NOT NULL,
+          "Status" TEXT NOT NULL,
+          CONSTRAINT "FK_Assignments_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "AvailabilitySlots" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_AvailabilitySlots" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "StartTime" TEXT NOT NULL,
+          "EndTime" TEXT NOT NULL,
+          "IsBooked" INTEGER NOT NULL,
+          CONSTRAINT "FK_AvailabilitySlots_Users_AdvisorID" FOREIGN KEY ("AdvisorID") REFERENCES "Users" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "ProjectGroups" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_ProjectGroups" PRIMARY KEY AUTOINCREMENT,
+          "GroupName" TEXT NOT NULL,
+          "AdvisorID" INTEGER NULL,
+          CONSTRAINT "FK_ProjectGroups_Users_AdvisorID" FOREIGN KEY ("AdvisorID") REFERENCES "Users" ("ID") ON DELETE RESTRICT
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Users" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Users" PRIMARY KEY AUTOINCREMENT,
+          "FullName" TEXT NOT NULL,
+          "Email" TEXT NOT NULL,
+          "PasswordHash" TEXT NOT NULL,
+          "Role" TEXT NOT NULL,
+          "GroupID" INTEGER NULL,
+          CONSTRAINT "FK_Users_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE SET NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Submissions" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Submissions" PRIMARY KEY AUTOINCREMENT,
+          "AssignmentID" INTEGER NOT NULL,
+          "StudentID" INTEGER NOT NULL,
+          "FileURL" TEXT NOT NULL,
+          "OriginalFileName" TEXT NULL,
+          "Version" TEXT NOT NULL,
+          "SubmissionDate" TEXT NOT NULL,
+          "IsLate" INTEGER NOT NULL,
+          "ReviewStatus" TEXT NOT NULL,
+          "Feedback" TEXT NULL,
+          "ReviewedAt" TEXT NULL,
+          CONSTRAINT "FK_Submissions_Assignments_AssignmentID" FOREIGN KEY ("AssignmentID") REFERENCES "Assignments" ("ID") ON DELETE CASCADE,
+          CONSTRAINT "FK_Submissions_Users_StudentID" FOREIGN KEY ("StudentID") REFERENCES "Users" ("ID") ON DELETE RESTRICT
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Appointments_GroupID" ON "Appointments" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Appointments_SlotID" ON "Appointments" ("SlotID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Assignments_GroupID" ON "Assignments" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_AvailabilitySlots_AdvisorID" ON "AvailabilitySlots" ("AdvisorID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_ProjectGroups_AdvisorID" ON "ProjectGroups" ("AdvisorID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Submissions_AssignmentID" ON "Submissions" ("AssignmentID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Submissions_StudentID" ON "Submissions" ("StudentID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE UNIQUE INDEX "IX_Users_Email" ON "Users" ("Email");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Users_GroupID" ON "Users" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS "u")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 13), @p1='?' (Size = 12), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 5)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 19), @p1='?' (Size = 15), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 20), @p1='?' (Size = 16), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 16), @p1='?' (Size = 8), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 21), @p1='?' (Size = 13), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 18), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 18), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ProjectGroups" ("AdvisorID", "GroupName")
+      VALUES (@p0, @p1)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 24)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ProjectGroups" ("AdvisorID", "GroupName")
+      VALUES (@p0, @p1)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 31), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 12)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 18), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {5548da24-44d9-435a-bba5-a7e2249208ef} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."GroupName" LIKE 'Group A%'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = 'elif.sahin@sas.edu'
+      LIMIT 1
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Advisor'
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Student' AND "u"."GroupID" IS NULL
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      LEFT JOIN "Users" AS "u0" ON "p"."ID" = "u0"."GroupID"
+      ORDER BY "p"."GroupName", "p"."ID", "u"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "t"."ID", "t"."AdvisorID", "t"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM (
+          SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+          FROM "ProjectGroups" AS "p"
+          WHERE "p"."ID" = @__groupId_0
+          LIMIT 2
+      ) AS "t"
+      LEFT JOIN "Users" AS "u" ON "t"."ID" = "u"."GroupID"
+      ORDER BY "t"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Advisor'
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Student' AND "u"."GroupID" IS NULL
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      LEFT JOIN "Users" AS "u0" ON "p"."ID" = "u0"."GroupID"
+      ORDER BY "p"."GroupName", "p"."ID", "u"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+  Passed TC-G10 A student without a group creates a group with a partner (SVTP-7) [361 ms]
+  Passed TC-P12 A student cannot book another advisor's slot [354 ms]
+  Passed TC-R03 Request revision without feedback is rejected [367 ms]
+  Passed TC-P17 A request whose slot time has already passed cannot be approved [269 ms]
+  Passed TC-X01 Task lists are filtered by role and group [376 ms]
+  Passed TC-P07 Request in own advisor's free slot -> Pending [294 ms]
+  Passed TC-I09 Admin adding a third student to a full group sees an error [1 s]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "t"."ID", "t"."AdvisorID", "t"."GroupName", "t"."ID0", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "t"."Email", "t"."FullName", "t"."GroupID", "t"."PasswordHash", "t"."Role"
+      FROM (
+          SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID" AS "ID0", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+          FROM "ProjectGroups" AS "p"
+          LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+          WHERE "p"."ID" = @__user_GroupID_0
+          LIMIT 2
+      ) AS "t"
+      LEFT JOIN "Users" AS "u0" ON "t"."ID" = "u0"."GroupID"
+      ORDER BY "t"."ID", "t"."ID0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0 AND "a"."Status" <> 'Done'
+      ORDER BY "a"."DueDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*)
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0 AND "a"."Status" = 'Pending'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+  Passed TC-A04 Advisor cannot assign a task to another advisor's group [314 ms]
+  Passed TC-I03 Invalid login shows an error and does not sign in [54 ms]
+  Passed TC-I04 Non-admin users cannot open admin pages(email: "efe.koca@sas.edu") [39 ms]
+  Passed TC-I04 Non-admin users cannot open admin pages(email: "ayse.yilmaz@sas.edu") [35 ms]
+  Passed TC-P14 The same group cannot request the same slot twice [324 ms]
+  Passed TC-I02 Valid login sets the auth cookie and opens the dashboard [58 ms]
+  Passed TC-I10 POST without anti-forgery token is rejected (400) [41 ms]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS "u"
+          WHERE "u"."Email" = @__normalized_0)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 21), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      ORDER BY "u"."Role", "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 20)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupNameStart_0_startswith='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "p"."GroupName" LIKE @__groupNameStart_0_startswith ESCAPE '\'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__userId_0
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__advisorId_0='?' (DbType = Int32), @__start_1='?' (DbType = DateTime), @__end_2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "AvailabilitySlots" AS "a"
+          WHERE "a"."AdvisorID" = @__advisorId_0 AND @__start_1 < "a"."EndTime" AND @__end_2 > "a"."StartTime")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__start_0='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."StartTime" = @__start_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__userId_0
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Appointments" AS "a"
+          WHERE "a"."SlotID" = @__slotId_0 AND "a"."Status" <> 'Rejected')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      DELETE FROM "AvailabilitySlots"
+      WHERE "ID" = @p0
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "AvailabilitySlots" AS "a"
+          WHERE "a"."ID" = @__slotId_0)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "AvailabilitySlots" AS "a"
+      INNER JOIN "Users" AS "u" ON "a"."AdvisorID" = "u"."ID"
+      WHERE "u"."Email" = 'mehmet.demir@sas.edu' AND NOT ("a"."IsBooked")
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 18)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      WHERE "p"."ID" = @__user_GroupID_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_AdvisorID_0='?' (DbType = Int32), @__now_1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__group_AdvisorID_0 AND NOT ("a"."IsBooked") AND "a"."StartTime" > @__now_1
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      WHERE "p"."ID" = @__user_GroupID_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_AdvisorID_0='?' (DbType = Int32), @__now_1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__group_AdvisorID_0 AND NOT ("a"."IsBooked") AND "a"."StartTime" > @__now_1
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_ID_0='?' (DbType = Int32), @__slotId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Appointments" AS "a"
+          WHERE "a"."GroupID" = @__group_ID_0 AND "a"."SlotID" = @__slotId_1 AND "a"."Status" <> 'Rejected')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32), @p5='?' (Size = 7), @p6='?' (Size = 17)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Appointments" ("AdvisorID", "AppointmentDate", "GroupID", "RequestedByID", "SlotID", "Status", "Topic")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Appointments" AS "a"
+      WHERE "a"."SlotID" = @__slotId_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 20)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_ID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."AdvisorID" = @__user_ID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__appointmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic", "a0"."ID", "a0"."AdvisorID", "a0"."EndTime", "a0"."IsBooked", "a0"."StartTime"
+      FROM "Appointments" AS "a"
+      LEFT JOIN "AvailabilitySlots" AS "a0" ON "a"."SlotID" = "a0"."ID"
+      WHERE "a"."ID" = @__appointmentId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__appointment_SlotID_0='?' (DbType = Int32), @__appointment_ID_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."SlotID" = @__appointment_SlotID_0 AND "a"."ID" <> @__appointment_ID_1 AND "a"."Status" = 'Pending'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Appointments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      UPDATE "AvailabilitySlots" SET "IsBooked" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+  Passed TC-I12 Admin creates an account that can then log in [187 ms]
+  Passed TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 1, expected: True) [375 ms]
+  Passed TC-I06 Advisor cannot open a group that is not assigned to him/her [56 ms]
+  Passed TC-P16 A slot with an active request cannot be deleted [378 ms]
+  Passed TC-I13 Advisor adds and deletes available hours over HTTP; students cannot open the page [118 ms]
+  Passed TC-I01 Anonymous user is redirected to the login page [2 ms]
+  Passed TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485760, expected: True) [287 ms]
+  Passed TC-I11 Appointment request -> advisor approval over HTTP books the slot [157 ms]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."DueDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupNameStart_0_startswith='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "p"."GroupName" LIKE @__groupNameStart_0_startswith ESCAPE '\'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      WHERE "a"."Title" = 'UML diagrams'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 2)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__assignmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Submissions" AS "s"
+          WHERE "s"."AssignmentID" = @__assignmentId_0 AND "s"."ReviewStatus" = 'Pending')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__assignmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*)
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__assignmentId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 9)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Assignments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (Size = 36), @p3='?' (DbType = Boolean), @p4='?' (Size = 10), @p5='?' (Size = 7), @p6='?' (DbType = DateTime), @p7='?' (DbType = Int32), @p8='?' (DbType = DateTime), @p9='?' (Size = 2)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Submissions" ("AssignmentID", "Feedback", "FileURL", "IsLate", "OriginalFileName", "ReviewStatus", "ReviewedAt", "StudentID", "SubmissionDate", "Version")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 18)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Assignments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 8), @p1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Submissions" SET "ReviewStatus" = @p0, "ReviewedAt" = @p1
+      WHERE "ID" = @p2
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+  Passed TC-I07 Student task list shows only the own group's tasks [66 ms]
+  Passed TC-I05 Student cannot open another group's task (403) [43 ms]
+  Passed TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 0, expected: False) [246 ms]
+  Passed TC-I08 Upload -> download -> advisor approval works end to end over HTTP [215 ms]
+  Passed TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485761, expected: False) [224 ms]
+  Passed TC-A02 Deadline equal to now is rejected (boundary) [212 ms]
+  Passed TC-S04 A second upload after a revision request becomes V2 [212 ms]
+  Passed TC-S02 Upload exactly at the deadline is not late (boundary) [210 ms]
+  Passed TC-S09 A new upload while the previous version is still waiting for review is rejected [214 ms]
+  Passed TC-S08 Upload to an approved (Done) task is rejected [212 ms]
+  Passed TC-S05 A student cannot upload to another group's task [232 ms]
+  Passed TC-R01 Approve -> submission Approved, task Done [213 ms]
+  Passed TC-S03 Upload one second after the deadline is marked late (boundary) [212 ms]
+  Passed TC-A03 Deadline one minute in the future is accepted (boundary) [210 ms]
+  Passed TC-R05 A submission cannot be reviewed twice [212 ms]
+[xUnit.net 00:00:11.17]   Finished:    StudentAdvisorSystem.Tests
+  Passed TC-S01 On-time upload creates V1, is not late and moves the task to In Review [215 ms]
+  Passed TC-A01 Deadline in the past is rejected [210 ms]
+Results File: /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/ci-results/tests/tests.trx
+
+Test Run Successful.
+Total tests: 91
+     Passed: 91
+ Total time: 15.2286 Seconds
+
+Attachments:
+  /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/ci-results/tests/34286d23-06ae-4fd2-ac49-8d8318abbe78/coverage.cobertura.xml

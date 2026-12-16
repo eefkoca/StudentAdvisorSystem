@@ -1,0 +1,14 @@
+[PASS] E2E-01 Login with a wrong password -> message 'Invalid e-mail or password.', url /Account/Login
+[PASS] E2E-02 Student logs in and sees own group on the dashboard -> group and advisor shown
+[PASS] E2E-03 Student task list -> Group A tasks only
+[PASS] E2E-04 Upload an .exe file -> Only .pdf, .docx, .pptx and .zip files are accepted.
+[PASS] E2E-05 Upload a PDF deliverable -> Your file was uploaded and sent to the advisor for review.
+[PASS] E2E-06 Request a meeting in the advisor's free slot -> Appointment request sent to your advisor.
+[PASS] E2E-07 Student opens /Admin/Users -> /Account/AccessDenied?ReturnUrl=%2FAdmin%2FUsers
+[PASS] E2E-08 Advisor requests a revision (first without, then with feedback) -> 'Feedback is required when requesting a revision.' then 'Revision requested.'
+[PASS] E2E-09 Advisor approves the meeting request -> Appointment approved.
+[PASS] E2E-10 Advisor adds a slot whose end is before its start -> The end time must be after the start time.
+[PASS] E2E-11 Student sees the advisor's feedback and the approved meeting -> feedback visible, meeting approved
+[PASS] E2E-12 Admin adds a 3rd student to Group A -> A group can have at most 2 students.
+[PASS] E2E-13 Admin creates a new student account -> User Deniz Kaya was created.
+[PASS] E2E-14 Student creates her own group with a partner -> Your project group was created.

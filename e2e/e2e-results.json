@@ -1,0 +1,114 @@
+[
+  {
+    "id": "E2E-01",
+    "title": "Login with a wrong password",
+    "expected": "Error 'Invalid e-mail or password.' and user stays on the login page",
+    "actual": "message 'Invalid e-mail or password.', url /Account/Login",
+    "status": "PASS",
+    "screenshot": "E2E-01.png"
+  },
+  {
+    "id": "E2E-02",
+    "title": "Student logs in and sees own group on the dashboard",
+    "expected": "Dashboard shows 'Group A - Library App' and advisor Dr. Ayse Yilmaz",
+    "actual": "group and advisor shown",
+    "status": "PASS",
+    "screenshot": "E2E-02.png"
+  },
+  {
+    "id": "E2E-03",
+    "title": "Student task list",
+    "expected": "Only Group A tasks are listed (no 'Project proposal' of Group B)",
+    "actual": "Group A tasks only",
+    "status": "PASS",
+    "screenshot": "E2E-03.png"
+  },
+  {
+    "id": "E2E-04",
+    "title": "Upload an .exe file",
+    "expected": "Upload rejected with a file-type message",
+    "actual": "Only .pdf, .docx, .pptx and .zip files are accepted.",
+    "status": "PASS",
+    "screenshot": "E2E-04.png"
+  },
+  {
+    "id": "E2E-05",
+    "title": "Upload a PDF deliverable",
+    "expected": "Success message, row 'V1' with the file name, task status 'In Review'",
+    "actual": "Your file was uploaded and sent to the advisor for review.",
+    "status": "PASS",
+    "screenshot": "E2E-05.png"
+  },
+  {
+    "id": "E2E-06",
+    "title": "Request a meeting in the advisor's free slot",
+    "expected": "Success message and a 'Pending' request in the list",
+    "actual": "Appointment request sent to your advisor.",
+    "status": "PASS",
+    "screenshot": "E2E-06.png"
+  },
+  {
+    "id": "E2E-07",
+    "title": "Student opens /Admin/Users",
+    "expected": "Access denied page",
+    "actual": "/Account/AccessDenied?ReturnUrl=%2FAdmin%2FUsers",
+    "status": "PASS",
+    "screenshot": "E2E-07.png"
+  },
+  {
+    "id": "E2E-08",
+    "title": "Advisor requests a revision (first without, then with feedback)",
+    "expected": "Without feedback: error; with feedback: 'Revision requested', task back to 'In Progress'",
+    "actual": "'Feedback is required when requesting a revision.' then 'Revision requested.'",
+    "status": "PASS",
+    "screenshot": "E2E-08.png"
+  },
+  {
+    "id": "E2E-09",
+    "title": "Advisor approves the meeting request",
+    "expected": "'Appointment approved.' and status 'Approved'",
+    "actual": "Appointment approved.",
+    "status": "PASS",
+    "screenshot": "E2E-09.png"
+  },
+  {
+    "id": "E2E-10",
+    "title": "Advisor adds a slot whose end is before its start",
+    "expected": "Error 'The end time must be after the start time.'",
+    "actual": "The end time must be after the start time.",
+    "status": "PASS",
+    "screenshot": "E2E-10.png"
+  },
+  {
+    "id": "E2E-11",
+    "title": "Student sees the advisor's feedback and the approved meeting",
+    "expected": "'Revision Requested' with feedback text; appointment 'Approved'",
+    "actual": "feedback visible, meeting approved",
+    "status": "PASS",
+    "screenshot": "E2E-11.png"
+  },
+  {
+    "id": "E2E-12",
+    "title": "Admin adds a 3rd student to Group A",
+    "expected": "Error 'A group can have at most 2 students.'",
+    "actual": "A group can have at most 2 students.",
+    "status": "PASS",
+    "screenshot": "E2E-12.png"
+  },
+  {
+    "id": "E2E-13",
+    "title": "Admin creates a new student account",
+    "expected": "'User Deniz Kaya was created.' and the user is listed",
+    "actual": "User Deniz Kaya was created.",
+    "status": "PASS",
+    "screenshot": "E2E-13.png"
+  },
+  {
+    "id": "E2E-14",
+    "title": "Student creates her own group with a partner",
+    "expected": "'Your project group was created.'; dashboard lists both members",
+    "actual": "Your project group was created.",
+    "status": "PASS",
+    "screenshot": "E2E-14.png"
+  }
+]

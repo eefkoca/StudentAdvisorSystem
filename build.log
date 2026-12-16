@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.csproj (in 6.13 sec).
+  Restored /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/StudentAdvisorSystem.Tests.csproj (in 6.13 sec).
+  StudentAdvisorSystem -> /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem/bin/Release/net8.0/StudentAdvisorSystem.dll
+  StudentAdvisorSystem.Tests -> /home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:14.48

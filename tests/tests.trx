@@ -1,0 +1,1468 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="07921791-5b1b-403e-8f2b-725383e05405" name="@runnervm5g69j 2026-12-16 16:53:04" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-16T16:53:04.6734005+00:00" queuing="2026-12-16T16:53:04.6734006+00:00" start="2026-12-16T16:52:59.4130115+00:00" finish="2026-12-16T16:53:14.6567097+00:00" />
+  <TestSettings name="default" id="e7a5facd-e80e-4c7f-98b1-991a1af3bc04">
+    <Deployment runDeploymentRoot="_runnervm5g69j_2026-12-16_16_53_04" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="deae6f3b-4d40-4100-aca0-87f3d01034cd" testId="fae534d5-40a6-033a-5cb9-e2d341b5557e" testName="TC-I09 Admin adding a third student to a full group sees an error" computerName="runnervm5g69j" duration="00:00:01.0771143" startTime="2026-12-16T16:53:10.5590391+00:00" endTime="2026-12-16T16:53:10.5590393+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="deae6f3b-4d40-4100-aca0-87f3d01034cd" />
+    <UnitTestResult executionId="e1bdb739-c421-41f3-bc87-fbb0791fcd7d" testId="42f44b75-1cfe-ff8d-7ea2-969b3120339c" testName="TC-R02 Request revision with feedback -&gt; Revision Requested, task In Progress" computerName="runnervm5g69j" duration="00:00:00.3707894" startTime="2026-12-16T16:53:09.1804990+00:00" endTime="2026-12-16T16:53:09.1804992+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1bdb739-c421-41f3-bc87-fbb0791fcd7d" />
+    <UnitTestResult executionId="10f26b72-105b-45ff-b0b4-89c7888ef144" testId="847c7a21-faa8-76dc-5823-a2188d5e13f1" testName="TC-P02 End time equal to start time is rejected (boundary)" computerName="runnervm5g69j" duration="00:00:00.3751404" startTime="2026-12-16T16:53:09.1015102+00:00" endTime="2026-12-16T16:53:09.1015104+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="10f26b72-105b-45ff-b0b4-89c7888ef144" />
+    <UnitTestResult executionId="0085ce7c-7890-44cc-9da3-417c046cc6d1" testId="022d3808-f51f-5ef2-bb06-63cf559bcc87" testName="TC-S03 Upload one second after the deadline is marked late (boundary)" computerName="runnervm5g69j" duration="00:00:00.2126175" startTime="2026-12-16T16:53:13.4637061+00:00" endTime="2026-12-16T16:53:13.4637063+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0085ce7c-7890-44cc-9da3-417c046cc6d1" />
+    <UnitTestResult executionId="dbe255b7-c306-412d-8cab-b13e38dd60af" testId="96af000f-781f-85ce-dfe6-af93dd7540da" testName="TC-A03 Deadline one minute in the future is accepted (boundary)" computerName="runnervm5g69j" duration="00:00:00.2108522" startTime="2026-12-16T16:53:13.6746884+00:00" endTime="2026-12-16T16:53:13.6746886+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dbe255b7-c306-412d-8cab-b13e38dd60af" />
+    <UnitTestResult executionId="a026573e-3c22-4be9-837f-5ae984dc7a4b" testId="2b2174fa-83c0-fca4-fb42-38b6abcd0314" testName="TC-P07 Request in own advisor's free slot -&gt; Pending" computerName="runnervm5g69j" duration="00:00:00.2943102" startTime="2026-12-16T16:53:10.3855348+00:00" endTime="2026-12-16T16:53:10.3855350+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a026573e-3c22-4be9-837f-5ae984dc7a4b" />
+    <UnitTestResult executionId="85cec25b-40db-4138-b9ce-983d2d8d51b2" testId="22cb0824-907a-ca77-a356-c6145515eea5" testName="TC-A02 Deadline equal to now is rejected (boundary)" computerName="runnervm5g69j" duration="00:00:00.2120624" startTime="2026-12-16T16:53:11.9541637+00:00" endTime="2026-12-16T16:53:11.9541639+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85cec25b-40db-4138-b9ce-983d2d8d51b2" />
+    <UnitTestResult executionId="f333b79e-8963-4886-966b-d93b9588f6ca" testId="0e3e3eaa-298b-291a-1947-7b1a34c7ba2f" testName="TC-G11 A student who already has a group cannot create another one" computerName="runnervm5g69j" duration="00:00:00.3822408" startTime="2026-12-16T16:53:06.9935295+00:00" endTime="2026-12-16T16:53:06.9935300+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f333b79e-8963-4886-966b-d93b9588f6ca" />
+    <UnitTestResult executionId="94db6a4e-0b2b-4fb6-9093-a72dc6eec8e5" testId="6f0a67f5-25e7-5f4b-b94a-648445e0d76a" testName="TC-G08 Empty or duplicate group name is rejected(name: &quot;   &quot;)" computerName="runnervm5g69j" duration="00:00:00.4343421" startTime="2026-12-16T16:53:04.9955230+00:00" endTime="2026-12-16T16:53:04.9955232+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94db6a4e-0b2b-4fb6-9093-a72dc6eec8e5" />
+    <UnitTestResult executionId="4d875ea1-debc-4231-86e3-1042b16ea812" testId="1ab9280f-ab15-ad4a-9cb4-aa43e97f6410" testName="TC-G02 Adding the 2nd student (capacity boundary) succeeds" computerName="runnervm5g69j" duration="00:00:00.3883055" startTime="2026-12-16T16:53:08.5380055+00:00" endTime="2026-12-16T16:53:08.5380055+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d875ea1-debc-4231-86e3-1042b16ea812" />
+    <UnitTestResult executionId="6a94b6d7-7666-4818-86b7-8f948e77cf45" testId="4fb471f8-fa7c-f712-1cf7-2b443296bfda" testName="TC-R01 Approve -&gt; submission Approved, task Done" computerName="runnervm5g69j" duration="00:00:00.2132115" startTime="2026-12-16T16:53:13.2509515+00:00" endTime="2026-12-16T16:53:13.2509516+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a94b6d7-7666-4818-86b7-8f948e77cf45" />
+    <UnitTestResult executionId="2df35903-168c-4186-8c1d-a311dcff78f1" testId="4cb193bc-3126-7ff2-385c-d54fdd0c68eb" testName="TC-G06 Assigning an advisor to a group succeeds" computerName="runnervm5g69j" duration="00:00:00.3752323" startTime="2026-12-16T16:53:09.2855022+00:00" endTime="2026-12-16T16:53:09.2855024+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2df35903-168c-4186-8c1d-a311dcff78f1" />
+    <UnitTestResult executionId="c53c964e-38ed-4cbb-b45a-59de91bfa8c1" testId="142328c0-a3c8-8e88-f30a-2d31c58f0da4" testName="TC-S08 Upload to an approved (Done) task is rejected" computerName="runnervm5g69j" duration="00:00:00.2125526" startTime="2026-12-16T16:53:12.8049796+00:00" endTime="2026-12-16T16:53:12.8049798+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c53c964e-38ed-4cbb-b45a-59de91bfa8c1" />
+    <UnitTestResult executionId="8e1aa4a4-54cc-4599-8eb8-cf9424de8874" testId="6ab2646c-beb6-e502-aca1-d8d51b9398d2" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;virus.exe&quot;, expected: False)" computerName="runnervm5g69j" duration="00:00:00.4836559" startTime="2026-12-16T16:53:06.0074921+00:00" endTime="2026-12-16T16:53:06.0074922+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8e1aa4a4-54cc-4599-8eb8-cf9424de8874" />
+    <UnitTestResult executionId="4f840678-eab3-4c47-8d95-3223099019b9" testId="bc778527-71a6-71e3-5d46-f9efb508034b" testName="TC-A04 Advisor cannot assign a task to another advisor's group" computerName="runnervm5g69j" duration="00:00:00.3141569" startTime="2026-12-16T16:53:10.6076615+00:00" endTime="2026-12-16T16:53:10.6076618+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f840678-eab3-4c47-8d95-3223099019b9" />
+    <UnitTestResult executionId="1ea0c44f-3571-4c80-8d7a-eefd5b02ace9" testId="9f0a9e17-c304-365a-544a-2dff55db13ac" testName="TC-U02 Wrong password is rejected" computerName="runnervm5g69j" duration="00:00:00.4468785" startTime="2026-12-16T16:53:06.4324911+00:00" endTime="2026-12-16T16:53:06.4324914+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ea0c44f-3571-4c80-8d7a-eefd5b02ace9" />
+    <UnitTestResult executionId="68f17b90-b6db-4778-bb57-a2bcf6e12211" testId="786a75bf-593c-2d55-9b8c-c456f9190acc" testName="TC-P05 Adjacent slot (end = next start) is accepted (boundary)" computerName="runnervm5g69j" duration="00:00:00.3668436" startTime="2026-12-16T16:53:08.7255144+00:00" endTime="2026-12-16T16:53:08.7255146+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68f17b90-b6db-4778-bb57-a2bcf6e12211" />
+    <UnitTestResult executionId="331c012a-e177-4f3a-9a36-f71cd3fbd9de" testId="d39af161-293e-72b0-0094-415edb561451" testName="TC-S05 A student cannot upload to another group's task" computerName="runnervm5g69j" duration="00:00:00.2324594" startTime="2026-12-16T16:53:13.0376051+00:00" endTime="2026-12-16T16:53:13.0376053+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="331c012a-e177-4f3a-9a36-f71cd3fbd9de" />
+    <UnitTestResult executionId="58bf69ba-d369-49bf-9812-24aec82df297" testId="2348ef3d-0754-9ea9-d5a6-508400a1f791" testName="TC-G05 An advisor cannot be added as a group member" computerName="runnervm5g69j" duration="00:00:00.3714826" startTime="2026-12-16T16:53:08.9095091+00:00" endTime="2026-12-16T16:53:08.9095093+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58bf69ba-d369-49bf-9812-24aec82df297" />
+    <UnitTestResult executionId="0bd70199-4f63-460e-8073-489f66bc1cbb" testId="aa482bff-5fe9-f477-b490-86e63b78e068" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;notes.txt&quot;, expected: False)" computerName="runnervm5g69j" duration="00:00:00.4363008" startTime="2026-12-16T16:53:05.5225408+00:00" endTime="2026-12-16T16:53:05.5225410+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0bd70199-4f63-460e-8073-489f66bc1cbb" />
+    <UnitTestResult executionId="fe8bc65a-da5a-4c08-b9b5-739fbdd0cb45" testId="29aa79e1-ee8d-9314-457e-73a617a94d91" testName="TC-U09 Unknown role or invalid e-mail is rejected(email: &quot;not-an-email&quot;, role: &quot;Student&quot;)" computerName="runnervm5g69j" duration="00:00:00.3641676" startTime="2026-12-16T16:53:05.9847043+00:00" endTime="2026-12-16T16:53:05.9847045+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fe8bc65a-da5a-4c08-b9b5-739fbdd0cb45" />
+    <UnitTestResult executionId="6207bc1c-4b43-4f2f-a9d1-463f4e62803e" testId="97f68ffa-30e6-f390-4ee4-39b53fb65b52" testName="TC-G03 Adding a 3rd student is rejected" computerName="runnervm5g69j" duration="00:00:01.2274510" startTime="2026-12-16T16:53:04.5610786+00:00" endTime="2026-12-16T16:53:04.5610788+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6207bc1c-4b43-4f2f-a9d1-463f4e62803e" />
+    <UnitTestResult executionId="6614c296-b543-4147-9a1e-38c40554ec3b" testId="7c64dd0f-e08e-91fa-5b19-f9f04ef0f6fb" testName="TC-U05 Empty e-mail or password is rejected(email: null, password: &quot;x&quot;)" computerName="runnervm5g69j" duration="00:00:01.0690928" startTime="2026-12-16T16:53:04.4047803+00:00" endTime="2026-12-16T16:53:04.4047941+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6614c296-b543-4147-9a1e-38c40554ec3b" />
+    <UnitTestResult executionId="d85c9c69-f65d-4510-abe8-cf7e0b56195c" testId="6ab75a3d-4c7b-e9e6-5512-749ae53af859" testName="TC-G09 Removing a student frees a place in the group" computerName="runnervm5g69j" duration="00:00:00.3991288" startTime="2026-12-16T16:53:06.1505270+00:00" endTime="2026-12-16T16:53:06.1505272+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d85c9c69-f65d-4510-abe8-cf7e0b56195c" />
+    <UnitTestResult executionId="00e8792c-bb6e-4758-b77b-78d9b47e26d9" testId="34882fbd-94dd-0afd-416b-25051bfcedbf" testName="TC-P10 Approved or rejected requests cannot be decided again" computerName="runnervm5g69j" duration="00:00:00.5048098" startTime="2026-12-16T16:53:07.0465095+00:00" endTime="2026-12-16T16:53:07.0465097+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00e8792c-bb6e-4758-b77b-78d9b47e26d9" />
+    <UnitTestResult executionId="6841d190-0fc3-4ca6-889c-794fe2b767c5" testId="c8946795-b5ca-052a-9467-56b023f5d06f" testName="TC-R06 After a revision request the student can upload V2" computerName="runnervm5g69j" duration="00:00:00.4367180" startTime="2026-12-16T16:53:07.6365048+00:00" endTime="2026-12-16T16:53:07.6365050+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6841d190-0fc3-4ca6-889c-794fe2b767c5" />
+    <UnitTestResult executionId="f29a83e6-c56b-40db-83bb-36cb0f6079a6" testId="7d7e163e-8924-526a-58ba-126132234221" testName="TC-G08 Empty or duplicate group name is rejected(name: &quot;&quot;)" computerName="runnervm5g69j" duration="00:00:00.3781935" startTime="2026-12-16T16:53:05.3745098+00:00" endTime="2026-12-16T16:53:05.3745101+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f29a83e6-c56b-40db-83bb-36cb0f6079a6" />
+    <UnitTestResult executionId="1643a050-7589-4222-8880-ddb36b8d5c3d" testId="1ad9b558-c544-a2f2-4acf-c9cc53ddcac7" testName="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 0, expected: False)" computerName="runnervm5g69j" duration="00:00:00.2462503" startTime="2026-12-16T16:53:11.5174051+00:00" endTime="2026-12-16T16:53:11.5174052+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1643a050-7589-4222-8880-ddb36b8d5c3d" />
+    <UnitTestResult executionId="4ffcbd2d-005d-49ab-828d-40393fac2be1" testId="404e21c6-7985-8fdf-84f1-244dfd37593a" testName="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 0, expected: False)" computerName="runnervm5g69j" duration="00:00:00.3845820" startTime="2026-12-16T16:53:08.3994988+00:00" endTime="2026-12-16T16:53:08.3994990+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ffcbd2d-005d-49ab-828d-40393fac2be1" />
+    <UnitTestResult executionId="02c5068f-a944-425c-ae35-83a4676dafda" testId="4febda4f-6185-e459-df1c-e788018ede60" testName="TC-U04 Login e-mail is case-insensitive and trimmed(email: &quot;  s1@test.edu &quot;)" computerName="runnervm5g69j" duration="00:00:00.4366688" startTime="2026-12-16T16:53:08.0775175+00:00" endTime="2026-12-16T16:53:08.0775177+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="02c5068f-a944-425c-ae35-83a4676dafda" />
+    <UnitTestResult executionId="68d0a278-c77a-4065-89a6-a8e6c55b5374" testId="2736d465-f420-5136-2b93-d765402d92e0" testName="TC-P17 A request whose slot time has already passed cannot be approved" computerName="runnervm5g69j" duration="00:00:00.2695534" startTime="2026-12-16T16:53:10.0913741+00:00" endTime="2026-12-16T16:53:10.0913743+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68d0a278-c77a-4065-89a6-a8e6c55b5374" />
+    <UnitTestResult executionId="c4a251c9-3ec3-4780-8c93-c0001d5a8c75" testId="076aa989-6aa3-a5df-eaf4-80b07df39af4" testName="TC-G08 Empty or duplicate group name is rejected(name: &quot;Group A&quot;)" computerName="runnervm5g69j" duration="00:00:00.3762711" startTime="2026-12-16T16:53:05.7505125+00:00" endTime="2026-12-16T16:53:05.7505129+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c4a251c9-3ec3-4780-8c93-c0001d5a8c75" />
+    <UnitTestResult executionId="91e80973-6527-42d5-a8aa-38927d58fa38" testId="168ee26d-bdc1-57c7-009d-a6b3b527f642" testName="TC-I04 Non-admin users cannot open admin pages(email: &quot;ayse.yilmaz@sas.edu&quot;)" computerName="runnervm5g69j" duration="00:00:00.0355400" startTime="2026-12-16T16:53:10.6924815+00:00" endTime="2026-12-16T16:53:10.6924817+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91e80973-6527-42d5-a8aa-38927d58fa38" />
+    <UnitTestResult executionId="30162999-202c-4e09-8af5-1495967e345a" testId="439186b0-8645-b9b5-2ba4-b213d7439fef" testName="TC-I03 Invalid login shows an error and does not sign in" computerName="runnervm5g69j" duration="00:00:00.0549866" startTime="2026-12-16T16:53:10.6177703+00:00" endTime="2026-12-16T16:53:10.6177703+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30162999-202c-4e09-8af5-1495967e345a" />
+    <UnitTestResult executionId="783b8fe5-7511-4d33-995e-88140dac6cb2" testId="5b981580-73e9-64d5-b43e-fa5a5193fae8" testName="TC-I02 Valid login sets the auth cookie and opens the dashboard" computerName="runnervm5g69j" duration="00:00:00.0589546" startTime="2026-12-16T16:53:10.7518889+00:00" endTime="2026-12-16T16:53:10.7518890+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="783b8fe5-7511-4d33-995e-88140dac6cb2" />
+    <UnitTestResult executionId="ee1aa4ed-9f7b-4676-9a8d-7d266bb835f5" testId="87204b73-93c3-b39f-0185-f654b2fe2246" testName="TC-A01 Deadline in the past is rejected" computerName="runnervm5g69j" duration="00:00:00.2109809" startTime="2026-12-16T16:53:14.3149127+00:00" endTime="2026-12-16T16:53:14.3149129+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ee1aa4ed-9f7b-4676-9a8d-7d266bb835f5" />
+    <UnitTestResult executionId="b90766c4-060a-4e68-977f-f8f821745773" testId="bbb5f611-bc84-0008-076e-72f4ea605458" testName="TC-P15 Another advisor cannot decide on the request" computerName="runnervm5g69j" duration="00:00:00.4299760" startTime="2026-12-16T16:53:05.6155665+00:00" endTime="2026-12-16T16:53:05.6155667+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b90766c4-060a-4e68-977f-f8f821745773" />
+    <UnitTestResult executionId="c874665a-5f96-419f-b06c-bb97dfa61e0e" testId="0313c1d5-e2c1-dacb-3d01-1481ebd5e2a4" testName="TC-P08 Pending -&gt; Approved books the slot and rejects competing requests" computerName="runnervm5g69j" duration="00:00:00.4813825" startTime="2026-12-16T16:53:07.9605312+00:00" endTime="2026-12-16T16:53:07.9605315+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c874665a-5f96-419f-b06c-bb97dfa61e0e" />
+    <UnitTestResult executionId="6539d6da-8b93-47a6-a6f2-a738e3eeb7cc" testId="e4160fd7-70e3-5938-b76f-f7b7f6b9ee11" testName="TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 240, expected: True)" computerName="runnervm5g69j" duration="00:00:00.3543199" startTime="2026-12-16T16:53:04.7594844+00:00" endTime="2026-12-16T16:53:04.7594845+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6539d6da-8b93-47a6-a6f2-a738e3eeb7cc" />
+    <UnitTestResult executionId="a8c1f104-0543-4ef3-8cec-ca9bdebc2dea" testId="582c5d36-677f-d102-9e46-c7f9bad82bde" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;noextension&quot;, expected: False)" computerName="runnervm5g69j" duration="00:00:00.3789805" startTime="2026-12-16T16:53:07.1993350+00:00" endTime="2026-12-16T16:53:07.1993352+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8c1f104-0543-4ef3-8cec-ca9bdebc2dea" />
+    <UnitTestResult executionId="21d66eec-9dfb-48f5-9ad9-f5aeac90bc12" testId="5dcfbecd-df87-54ac-ae1f-6286796dfaaf" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;code.zip&quot;, expected: True)" computerName="runnervm5g69j" duration="00:00:00.4138604" startTime="2026-12-16T16:53:06.4205896+00:00" endTime="2026-12-16T16:53:06.4205898+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="21d66eec-9dfb-48f5-9ad9-f5aeac90bc12" />
+    <UnitTestResult executionId="f95f3fca-3661-451c-9af4-53a1dce619eb" testId="4ce25cee-183d-80ee-1606-0af0820b13bf" testName="TC-P11 A booked slot cannot be requested" computerName="runnervm5g69j" duration="00:00:00.4322628" startTime="2026-12-16T16:53:07.4784979+00:00" endTime="2026-12-16T16:53:07.4784981+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f95f3fca-3661-451c-9af4-53a1dce619eb" />
+    <UnitTestResult executionId="5cc5b66c-93b0-407a-8a04-26ea92c8e010" testId="5cbb311b-0862-fd61-1b25-08b26587d123" testName="TC-I07 Student task list shows only the own group's tasks" computerName="runnervm5g69j" duration="00:00:00.0661566" startTime="2026-12-16T16:53:11.3862560+00:00" endTime="2026-12-16T16:53:11.3862562+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5cc5b66c-93b0-407a-8a04-26ea92c8e010" />
+    <UnitTestResult executionId="a60f75f9-a6b9-4c0b-815d-733854d61edd" testId="fc583cae-7791-c65f-a83c-c2d24ea3ba33" testName="TC-G12 A partner who already belongs to a group is rejected and no group is created" computerName="runnervm5g69j" duration="00:00:00.3821354" startTime="2026-12-16T16:53:07.7615042+00:00" endTime="2026-12-16T16:53:07.7615045+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a60f75f9-a6b9-4c0b-815d-733854d61edd" />
+    <UnitTestResult executionId="5a17d484-8422-4a7a-9592-170152058b67" testId="2b0ea65b-123b-b8b8-0e68-b9eaeda3500f" testName="TC-S04 A second upload after a revision request becomes V2" computerName="runnervm5g69j" duration="00:00:00.2124724" startTime="2026-12-16T16:53:12.1668602+00:00" endTime="2026-12-16T16:53:12.1668603+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a17d484-8422-4a7a-9592-170152058b67" />
+    <UnitTestResult executionId="e7889e7c-cf0f-430f-a4a8-0877a0bb0c3e" testId="a2d7caf4-4574-5317-e2b1-53d4a64e709c" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;slides.pptx&quot;, expected: True)" computerName="runnervm5g69j" duration="00:00:00.4721295" startTime="2026-12-16T16:53:05.0865030+00:00" endTime="2026-12-16T16:53:05.0865032+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7889e7c-cf0f-430f-a4a8-0877a0bb0c3e" />
+    <UnitTestResult executionId="87ab9e07-39c1-4121-915d-4e31fd74ded4" testId="6815f8f8-d550-38cc-4c6a-9e61cdcc1251" testName="TC-U01 Valid e-mail and password log the user in" computerName="runnervm5g69j" duration="00:00:00.4911265" startTime="2026-12-16T16:53:09.4744034+00:00" endTime="2026-12-16T16:53:09.4744036+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87ab9e07-39c1-4121-915d-4e31fd74ded4" />
+    <UnitTestResult executionId="f7f5cef7-2179-4005-9be9-74f5ad9a129c" testId="60a75173-d595-7872-b68d-c0a2aae267ba" testName="TC-I13 Advisor adds and deletes available hours over HTTP; students cannot open the page" computerName="runnervm5g69j" duration="00:00:00.1180953" startTime="2026-12-16T16:53:11.1600355+00:00" endTime="2026-12-16T16:53:11.1600357+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7f5cef7-2179-4005-9be9-74f5ad9a129c" />
+    <UnitTestResult executionId="b3d1d816-5627-47e6-8116-bfcdd567f03f" testId="ffcfd31b-2497-ba2e-ca56-33d5076e4e1a" testName="TC-G01 Adding the 1st student to an empty group succeeds" computerName="runnervm5g69j" duration="00:00:00.3897762" startTime="2026-12-16T16:53:08.1495435+00:00" endTime="2026-12-16T16:53:08.1495438+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b3d1d816-5627-47e6-8116-bfcdd567f03f" />
+    <UnitTestResult executionId="33f8962e-10a3-4b54-b704-9923f9e7f8ba" testId="67d8b7dc-ab9c-650a-81d9-37a0cccb2900" testName="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 1, expected: True)" computerName="runnervm5g69j" duration="00:00:00.3756910" startTime="2026-12-16T16:53:10.9834809+00:00" endTime="2026-12-16T16:53:10.9834810+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="33f8962e-10a3-4b54-b704-9923f9e7f8ba" />
+    <UnitTestResult executionId="aa433738-144b-4292-9990-c0c1551cd7a1" testId="4a0bda06-c088-6d8f-5c8e-4673602693bd" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;report.pdf&quot;, expected: True)" computerName="runnervm5g69j" duration="00:00:00.3997859" startTime="2026-12-16T16:53:06.8214946+00:00" endTime="2026-12-16T16:53:06.8214947+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa433738-144b-4292-9990-c0c1551cd7a1" />
+    <UnitTestResult executionId="651d50c7-66e3-4fdb-be6f-484d85e65328" testId="0fd993ee-51c4-f3d6-a943-ff15517eeef1" testName="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;report.DOCX&quot;, expected: True)" computerName="runnervm5g69j" duration="00:00:00.6901726" startTime="2026-12-16T16:53:04.6112839+00:00" endTime="2026-12-16T16:53:04.6112841+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="651d50c7-66e3-4fdb-be6f-484d85e65328" />
+    <UnitTestResult executionId="2ff0491d-2adc-4df9-90b0-403a16c67b89" testId="cba3f951-cf45-dcc9-2458-195d7c450c8d" testName="TC-I10 POST without anti-forgery token is rejected (400)" computerName="runnervm5g69j" duration="00:00:00.0419853" startTime="2026-12-16T16:53:10.7960718+00:00" endTime="2026-12-16T16:53:10.7960720+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ff0491d-2adc-4df9-90b0-403a16c67b89" />
+    <UnitTestResult executionId="8797a2df-b1f0-4af7-b935-0fb7fda2c151" testId="3b2726c5-b4ae-b525-17dd-76345f037dc1" testName="TC-I01 Anonymous user is redirected to the login page" computerName="runnervm5g69j" duration="00:00:00.0027318" startTime="2026-12-16T16:53:11.1618560+00:00" endTime="2026-12-16T16:53:11.1618561+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8797a2df-b1f0-4af7-b935-0fb7fda2c151" />
+    <UnitTestResult executionId="79d5c3cf-411f-4a58-a5c0-16f4cd70a44f" testId="5995b79d-cc55-ac7c-2076-4d15cf870751" testName="TC-I12 Admin creates an account that can then log in" computerName="runnervm5g69j" duration="00:00:00.1870217" startTime="2026-12-16T16:53:10.9826417+00:00" endTime="2026-12-16T16:53:10.9826419+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79d5c3cf-411f-4a58-a5c0-16f4cd70a44f" />
+    <UnitTestResult executionId="6ba0615d-752c-4785-a124-a704d77684e0" testId="7f7038fc-63c4-a4fc-9713-d9a55cee4356" testName="TC-P06 Students cannot define available hours" computerName="runnervm5g69j" duration="00:00:00.3670716" startTime="2026-12-16T16:53:09.4661304+00:00" endTime="2026-12-16T16:53:09.4661307+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ba0615d-752c-4785-a124-a704d77684e0" />
+    <UnitTestResult executionId="324a758e-bdbd-43e2-b7b1-aa9783da22ec" testId="90b69994-7c91-83aa-a4f6-e9f19e5d2f64" testName="TC-G04 A student who is already in another group cannot be added" computerName="runnervm5g69j" duration="00:00:00.3834476" startTime="2026-12-16T16:53:07.3775164+00:00" endTime="2026-12-16T16:53:07.3775166+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="324a758e-bdbd-43e2-b7b1-aa9783da22ec" />
+    <UnitTestResult executionId="d11f89b8-ccfc-4ffc-b8e3-6dced940f70b" testId="a19cd025-ecbf-57f1-ac55-7bdf84e2e7ab" testName="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 150, expected: True)" computerName="runnervm5g69j" duration="00:00:00.4099885" startTime="2026-12-16T16:53:08.8095029+00:00" endTime="2026-12-16T16:53:08.8095032+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d11f89b8-ccfc-4ffc-b8e3-6dced940f70b" />
+    <UnitTestResult executionId="8b0ef4c7-ba07-4509-a24a-53f7887ac3a0" testId="07b6d677-d9aa-594e-6110-9da09930d613" testName="TC-U05 Empty e-mail or password is rejected(email: &quot;s1@test.edu&quot;, password: &quot;&quot;)" computerName="runnervm5g69j" duration="00:00:00.3509310" startTime="2026-12-16T16:53:04.7555298+00:00" endTime="2026-12-16T16:53:04.7555300+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b0ef4c7-ba07-4509-a24a-53f7887ac3a0" />
+    <UnitTestResult executionId="e6126538-af6c-4043-b3bf-05a7c324031d" testId="7dcbaa5a-960c-cb07-50fd-4246c23cc203" testName="TC-I06 Advisor cannot open a group that is not assigned to him/her" computerName="runnervm5g69j" duration="00:00:00.0563413" startTime="2026-12-16T16:53:11.0398159+00:00" endTime="2026-12-16T16:53:11.0398162+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e6126538-af6c-4043-b3bf-05a7c324031d" />
+    <UnitTestResult executionId="9280251e-3aa3-487c-9695-f71615de7ed4" testId="739ba9a2-e113-e1aa-1b0c-3315fd4ed467" testName="TC-G10 A student without a group creates a group with a partner (SVTP-7)" computerName="runnervm5g69j" duration="00:00:00.3614028" startTime="2026-12-16T16:53:09.6465366+00:00" endTime="2026-12-16T16:53:09.6465368+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9280251e-3aa3-487c-9695-f71615de7ed4" />
+    <UnitTestResult executionId="ec0b859f-aaa1-4cf0-b1ef-fa39090dac35" testId="a729391d-b969-1b70-0a96-533a25444fa0" testName="TC-S02 Upload exactly at the deadline is not late (boundary)" computerName="runnervm5g69j" duration="00:00:00.2108048" startTime="2026-12-16T16:53:12.3777937+00:00" endTime="2026-12-16T16:53:12.3777939+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec0b859f-aaa1-4cf0-b1ef-fa39090dac35" />
+    <UnitTestResult executionId="207e91ed-0f3a-46d1-9444-7b361e42f845" testId="9bfe01b1-a8a6-792a-026d-64e1a4c0dc8c" testName="TC-P04 Overlapping slot is rejected" computerName="runnervm5g69j" duration="00:00:00.5002764" startTime="2026-12-16T16:53:06.1165172+00:00" endTime="2026-12-16T16:53:06.1165175+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="207e91ed-0f3a-46d1-9444-7b361e42f845" />
+    <UnitTestResult executionId="e28a8142-2e5c-4654-a3a7-aa9ff78c908d" testId="f894a867-66b1-ce71-1b3f-0c80a98fb1b4" testName="TC-P13 A student without a group cannot request an appointment" computerName="runnervm5g69j" duration="00:00:00.4248220" startTime="2026-12-16T16:53:06.5413986+00:00" endTime="2026-12-16T16:53:06.5413988+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e28a8142-2e5c-4654-a3a7-aa9ff78c908d" />
+    <UnitTestResult executionId="e7fe32cb-fbf0-4296-8e3f-5624b2376187" testId="bff77a9d-622d-8958-6ff0-2eea8aba0d21" testName="TC-S01 On-time upload creates V1, is not late and moves the task to In Review" computerName="runnervm5g69j" duration="00:00:00.2158350" startTime="2026-12-16T16:53:14.1037815+00:00" endTime="2026-12-16T16:53:14.1037817+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7fe32cb-fbf0-4296-8e3f-5624b2376187" />
+    <UnitTestResult executionId="0f02d115-6972-4a19-abc5-e2f1841ff511" testId="b7d86e29-585c-f329-3700-398257304c2d" testName="TC-R03 Request revision without feedback is rejected" computerName="runnervm5g69j" duration="00:00:00.3675813" startTime="2026-12-16T16:53:09.9169199+00:00" endTime="2026-12-16T16:53:09.9169201+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f02d115-6972-4a19-abc5-e2f1841ff511" />
+    <UnitTestResult executionId="8fceba8a-8d08-4d1f-a2d9-d479e6ac1bcf" testId="688cd32c-ba6f-13ac-4ec5-9880a169cf27" testName="TC-U05 Empty e-mail or password is rejected(email: &quot;&quot;, password: &quot;x&quot;)" computerName="runnervm5g69j" duration="00:00:00.4824272" startTime="2026-12-16T16:53:05.2378880+00:00" endTime="2026-12-16T16:53:05.2378882+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8fceba8a-8d08-4d1f-a2d9-d479e6ac1bcf" />
+    <UnitTestResult executionId="15b0145c-913b-4559-9510-2dcc8b975ec9" testId="32250327-fd78-eb39-bef7-b2e0ab2bc042" testName="TC-G07 Assigning a student as advisor is rejected" computerName="runnervm5g69j" duration="00:00:00.4605672" startTime="2026-12-16T16:53:06.6104312+00:00" endTime="2026-12-16T16:53:06.6104314+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15b0145c-913b-4559-9510-2dcc8b975ec9" />
+    <UnitTestResult executionId="3e528570-195f-4198-abb2-2e42639cebf6" testId="91e1ecf4-52f0-3ace-0d27-6ac8dfa489d9" testName="TC-P09 Pending -&gt; Rejected keeps the slot free" computerName="runnervm5g69j" duration="00:00:00.3964463" startTime="2026-12-16T16:53:08.3567556+00:00" endTime="2026-12-16T16:53:08.3567557+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e528570-195f-4198-abb2-2e42639cebf6" />
+    <UnitTestResult executionId="e00f151d-9c5c-419e-9cc5-fe5638e87e4f" testId="2db3f262-65cc-7398-5136-b76534096531" testName="TC-P01 Slot starting in the past is rejected" computerName="runnervm5g69j" duration="00:00:01.0699823" startTime="2026-12-16T16:53:04.4175520+00:00" endTime="2026-12-16T16:53:04.4175523+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e00f151d-9c5c-419e-9cc5-fe5638e87e4f" />
+    <UnitTestResult executionId="397736f9-007c-4dc1-95e3-51d85d7b0ebf" testId="96b9ee52-b874-067e-ec3d-10b803db9b03" testName="TC-S09 A new upload while the previous version is still waiting for review is rejected" computerName="runnervm5g69j" duration="00:00:00.2143712" startTime="2026-12-16T16:53:12.5922985+00:00" endTime="2026-12-16T16:53:12.5922986+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="397736f9-007c-4dc1-95e3-51d85d7b0ebf" />
+    <UnitTestResult executionId="0626d5ab-35f8-4bef-a585-504fdfaa3991" testId="196212d3-2132-191e-1b19-22a4e4d933b3" testName="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 151, expected: False)" computerName="runnervm5g69j" duration="00:00:00.3783925" startTime="2026-12-16T16:53:08.0155235+00:00" endTime="2026-12-16T16:53:08.0155247+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0626d5ab-35f8-4bef-a585-504fdfaa3991" />
+    <UnitTestResult executionId="764256e8-7830-431e-8127-26db317b23e0" testId="311a08ba-3711-7a9c-d1ec-2a88ddfc555d" testName="TC-P16 A slot with an active request cannot be deleted" computerName="runnervm5g69j" duration="00:00:00.3783618" startTime="2026-12-16T16:53:11.0882492+00:00" endTime="2026-12-16T16:53:11.0882494+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="764256e8-7830-431e-8127-26db317b23e0" />
+    <UnitTestResult executionId="37693d1c-e2b1-465e-acad-b2e176bfc885" testId="d4ef9608-4ffa-2660-44bb-c737031eeaab" testName="TC-X01 Task lists are filtered by role and group" computerName="runnervm5g69j" duration="00:00:00.3763020" startTime="2026-12-16T16:53:10.2935374+00:00" endTime="2026-12-16T16:53:10.2935376+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="37693d1c-e2b1-465e-acad-b2e176bfc885" />
+    <UnitTestResult executionId="5e7acc21-84c8-4c19-870a-38f827100186" testId="877ed686-9dee-0c3d-23d2-b0b9b7e5696f" testName="TC-U07 Password of 8 characters is accepted (boundary)" computerName="runnervm5g69j" duration="00:00:00.4578963" startTime="2026-12-16T16:53:08.5375157+00:00" endTime="2026-12-16T16:53:08.5375159+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e7acc21-84c8-4c19-870a-38f827100186" />
+    <UnitTestResult executionId="334d4a1e-0dc3-41e9-8b86-052d81dee985" testId="6e556f63-1367-22ac-f288-17100cf02523" testName="TC-P14 The same group cannot request the same slot twice" computerName="runnervm5g69j" duration="00:00:00.3241801" startTime="2026-12-16T16:53:10.7099041+00:00" endTime="2026-12-16T16:53:10.7099042+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="334d4a1e-0dc3-41e9-8b86-052d81dee985" />
+    <UnitTestResult executionId="4b009f90-b0c3-4985-8ab2-8ea0b5982bbb" testId="b7e20c6b-2518-f9ef-35a5-7b0154059694" testName="TC-P12 A student cannot book another advisor's slot" computerName="runnervm5g69j" duration="00:00:00.3544242" startTime="2026-12-16T16:53:09.8215060+00:00" endTime="2026-12-16T16:53:09.8215062+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4b009f90-b0c3-4985-8ab2-8ea0b5982bbb" />
+    <UnitTestResult executionId="615bd478-767f-4ca6-bd81-d73ad004b821" testId="19548a90-516b-3d8d-4d66-daca7beeba28" testName="TC-U08 Duplicate e-mail is rejected regardless of case" computerName="runnervm5g69j" duration="00:00:00.3768727" startTime="2026-12-16T16:53:07.1853608+00:00" endTime="2026-12-16T16:53:07.1853610+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="615bd478-767f-4ca6-bd81-d73ad004b821" />
+    <UnitTestResult executionId="3e905b25-4a16-4f1f-914d-46f040725f50" testId="5c714fdb-40d7-d4a6-1034-099f59387cf4" testName="TC-I04 Non-admin users cannot open admin pages(email: &quot;efe.koca@sas.edu&quot;)" computerName="runnervm5g69j" duration="00:00:00.0396945" startTime="2026-12-16T16:53:10.6566717+00:00" endTime="2026-12-16T16:53:10.6566719+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e905b25-4a16-4f1f-914d-46f040725f50" />
+    <UnitTestResult executionId="6771ce33-a908-45fb-8d93-1ebaf3bd10da" testId="828771f9-8c95-eae6-5f53-8ea23f4d4493" testName="TC-I05 Student cannot open another group's task (403)" computerName="runnervm5g69j" duration="00:00:00.0438832" startTime="2026-12-16T16:53:11.4305233+00:00" endTime="2026-12-16T16:53:11.4305235+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6771ce33-a908-45fb-8d93-1ebaf3bd10da" />
+    <UnitTestResult executionId="b65c3c46-085a-46d0-950f-d7024d6d18e7" testId="f0bc0157-57e8-b257-85ab-0ddea1e56909" testName="TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 241, expected: False)" computerName="runnervm5g69j" duration="00:00:00.4256074" startTime="2026-12-16T16:53:05.1845564+00:00" endTime="2026-12-16T16:53:05.1845566+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b65c3c46-085a-46d0-950f-d7024d6d18e7" />
+    <UnitTestResult executionId="03052cfc-3b1e-4314-8143-83f791e31d2f" testId="75d16d59-c0cf-0eb1-8840-c70a6fcfcb61" testName="TC-R05 A submission cannot be reviewed twice" computerName="runnervm5g69j" duration="00:00:00.2129938" startTime="2026-12-16T16:53:13.8878387+00:00" endTime="2026-12-16T16:53:13.8878389+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03052cfc-3b1e-4314-8143-83f791e31d2f" />
+    <UnitTestResult executionId="9e316051-2fdc-4fdf-9fdd-6d55adcfd92a" testId="30a0b8a3-696f-c020-087f-e7225a4b77ed" testName="TC-U06 Password of 7 characters is rejected (boundary)" computerName="runnervm5g69j" duration="00:00:00.4476789" startTime="2026-12-16T16:53:08.9845415+00:00" endTime="2026-12-16T16:53:08.9845417+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9e316051-2fdc-4fdf-9fdd-6d55adcfd92a" />
+    <UnitTestResult executionId="d6353104-5034-455d-bd50-222b52cd46c9" testId="40383973-edcf-2f6c-966f-4b90f63dea9e" testName="TC-I08 Upload -&gt; download -&gt; advisor approval works end to end over HTTP" computerName="runnervm5g69j" duration="00:00:00.2150846" startTime="2026-12-16T16:53:11.6458928+00:00" endTime="2026-12-16T16:53:11.6458930+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d6353104-5034-455d-bd50-222b52cd46c9" />
+    <UnitTestResult executionId="21c0db62-20e2-4f05-a373-084a7becd328" testId="863394f8-8049-6541-c852-3b493c5a1930" testName="TC-R04 Another group's advisor cannot review the submission" computerName="runnervm5g69j" duration="00:00:00.3676363" startTime="2026-12-16T16:53:09.5481354+00:00" endTime="2026-12-16T16:53:09.5481356+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="21c0db62-20e2-4f05-a373-084a7becd328" />
+    <UnitTestResult executionId="04b64f71-993a-408b-bcbd-b0035a86c4ec" testId="ad00842b-f698-9ab1-218f-93cfe94b7a1e" testName="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485760, expected: True)" computerName="runnervm5g69j" duration="00:00:00.2874740" startTime="2026-12-16T16:53:11.2710224+00:00" endTime="2026-12-16T16:53:11.2710226+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="04b64f71-993a-408b-bcbd-b0035a86c4ec" />
+    <UnitTestResult executionId="47658e53-2841-4b28-92c2-a205ee42ea56" testId="e4ca124c-9820-dd2e-e5a2-199fbc64b62f" testName="TC-U04 Login e-mail is case-insensitive and trimmed(email: &quot;S1@TEST.EDU&quot;)" computerName="runnervm5g69j" duration="00:00:00.4534780" startTime="2026-12-16T16:53:07.6399941+00:00" endTime="2026-12-16T16:53:07.6399942+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47658e53-2841-4b28-92c2-a205ee42ea56" />
+    <UnitTestResult executionId="745cafaf-8897-4e4d-b570-318feec56d84" testId="5f234577-6be7-a818-880d-88cd040040d8" testName="TC-U03 Unknown e-mail is rejected" computerName="runnervm5g69j" duration="00:00:00.3759262" startTime="2026-12-16T16:53:06.8094769+00:00" endTime="2026-12-16T16:53:06.8094771+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="745cafaf-8897-4e4d-b570-318feec56d84" />
+    <UnitTestResult executionId="0a86cf12-ebc0-4877-af2b-e6c53ad1384f" testId="3d3637a3-7316-5b23-9ef2-072cfe368ede" testName="TC-U09 Unknown role or invalid e-mail is rejected(email: &quot;x@test.edu&quot;, role: &quot;Teacher&quot;)" computerName="runnervm5g69j" duration="00:00:00.3796502" startTime="2026-12-16T16:53:05.6200169+00:00" endTime="2026-12-16T16:53:05.6200171+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a86cf12-ebc0-4877-af2b-e6c53ad1384f" />
+    <UnitTestResult executionId="be09cbc4-b080-4d74-8b6e-d028ffd35dc9" testId="74cf3e55-1959-8233-7dde-3f967cd2aac0" testName="TC-I11 Appointment request -&gt; advisor approval over HTTP books the slot" computerName="runnervm5g69j" duration="00:00:00.1575817" startTime="2026-12-16T16:53:11.3198026+00:00" endTime="2026-12-16T16:53:11.3198028+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="be09cbc4-b080-4d74-8b6e-d028ffd35dc9" />
+    <UnitTestResult executionId="83f8032b-932e-4b62-9f46-4863d61a02e4" testId="b5ffd80a-4415-af11-3217-188f882b9c1c" testName="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485761, expected: False)" computerName="runnervm5g69j" duration="00:00:00.2244716" startTime="2026-12-16T16:53:11.7419520+00:00" endTime="2026-12-16T16:53:11.7419522+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="83f8032b-932e-4b62-9f46-4863d61a02e4" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="TC-G01 Adding the 1st student to an empty group succeeds" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="ffcfd31b-2497-ba2e-ca56-33d5076e4e1a">
+      <Execution id="b3d1d816-5627-47e6-8116-bfcdd567f03f" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="FirstStudent" />
+    </UnitTest>
+    <UnitTest name="TC-S08 Upload to an approved (Done) task is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="142328c0-a3c8-8e88-f30a-2d31c58f0da4">
+      <Execution id="c53c964e-38ed-4cbb-b45a-59de91bfa8c1" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="UploadToDoneTask" />
+    </UnitTest>
+    <UnitTest name="TC-P08 Pending -&gt; Approved books the slot and rejects competing requests" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="0313c1d5-e2c1-dacb-3d01-1481ebd5e2a4">
+      <Execution id="c874665a-5f96-419f-b06c-bb97dfa61e0e" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="ApproveBooksSlot" />
+    </UnitTest>
+    <UnitTest name="TC-G09 Removing a student frees a place in the group" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="6ab75a3d-4c7b-e9e6-5512-749ae53af859">
+      <Execution id="d85c9c69-f65d-4510-abe8-cf7e0b56195c" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="RemoveStudent" />
+    </UnitTest>
+    <UnitTest name="TC-U05 Empty e-mail or password is rejected(email: null, password: &quot;x&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="7c64dd0f-e08e-91fa-5b19-f9f04ef0f6fb">
+      <Execution id="6614c296-b543-4147-9a1e-38c40554ec3b" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="EmptyInput" />
+    </UnitTest>
+    <UnitTest name="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 1, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="67d8b7dc-ab9c-650a-81d9-37a0cccb2900">
+      <Execution id="33f8962e-10a3-4b54-b704-9923f9e7f8ba" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileSize" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;notes.txt&quot;, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="aa482bff-5fe9-f477-b490-86e63b78e068">
+      <Execution id="0bd70199-4f63-460e-8073-489f66bc1cbb" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-G11 A student who already has a group cannot create another one" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="0e3e3eaa-298b-291a-1947-7b1a34c7ba2f">
+      <Execution id="f333b79e-8963-4886-966b-d93b9588f6ca" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="StudentWithGroupCannotCreate" />
+    </UnitTest>
+    <UnitTest name="TC-U03 Unknown e-mail is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5f234577-6be7-a818-880d-88cd040040d8">
+      <Execution id="745cafaf-8897-4e4d-b570-318feec56d84" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="UnknownEmail" />
+    </UnitTest>
+    <UnitTest name="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 0, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="404e21c6-7985-8fdf-84f1-244dfd37593a">
+      <Execution id="4ffcbd2d-005d-49ab-828d-40393fac2be1" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="TitleLength" />
+    </UnitTest>
+    <UnitTest name="TC-I05 Student cannot open another group's task (403)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="828771f9-8c95-eae6-5f53-8ea23f4d4493">
+      <Execution id="6771ce33-a908-45fb-8d93-1ebaf3bd10da" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="StudentOtherGroupForbidden" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;report.pdf&quot;, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="4a0bda06-c088-6d8f-5c8e-4673602693bd">
+      <Execution id="aa433738-144b-4292-9990-c0c1551cd7a1" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-I01 Anonymous user is redirected to the login page" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="3b2726c5-b4ae-b525-17dd-76345f037dc1">
+      <Execution id="8797a2df-b1f0-4af7-b935-0fb7fda2c151" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AnonymousRedirect" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;virus.exe&quot;, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="6ab2646c-beb6-e502-aca1-d8d51b9398d2">
+      <Execution id="8e1aa4a4-54cc-4599-8eb8-cf9424de8874" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-P11 A booked slot cannot be requested" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="4ce25cee-183d-80ee-1606-0af0820b13bf">
+      <Execution id="f95f3fca-3661-451c-9af4-53a1dce619eb" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="BookedSlot" />
+    </UnitTest>
+    <UnitTest name="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 0, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="1ad9b558-c544-a2f2-4acf-c9cc53ddcac7">
+      <Execution id="1643a050-7589-4222-8880-ddb36b8d5c3d" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileSize" />
+    </UnitTest>
+    <UnitTest name="TC-U02 Wrong password is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="9f0a9e17-c304-365a-544a-2dff55db13ac">
+      <Execution id="1ea0c44f-3571-4c80-8d7a-eefd5b02ace9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="WrongPassword" />
+    </UnitTest>
+    <UnitTest name="TC-S04 A second upload after a revision request becomes V2" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="2b0ea65b-123b-b8b8-0e68-b9eaeda3500f">
+      <Execution id="5a17d484-8422-4a7a-9592-170152058b67" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="SecondVersion" />
+    </UnitTest>
+    <UnitTest name="TC-X01 Task lists are filtered by role and group" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="d4ef9608-4ffa-2660-44bb-c737031eeaab">
+      <Execution id="37693d1c-e2b1-465e-acad-b2e176bfc885" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="VisibleTo" />
+    </UnitTest>
+    <UnitTest name="TC-G05 An advisor cannot be added as a group member" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="2348ef3d-0754-9ea9-d5a6-508400a1f791">
+      <Execution id="58bf69ba-d369-49bf-9812-24aec82df297" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="AdvisorAsMember" />
+    </UnitTest>
+    <UnitTest name="TC-P15 Another advisor cannot decide on the request" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="bbb5f611-bc84-0008-076e-72f4ea605458">
+      <Execution id="b90766c4-060a-4e68-977f-f8f821745773" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="OtherAdvisorDecides" />
+    </UnitTest>
+    <UnitTest name="TC-I02 Valid login sets the auth cookie and opens the dashboard" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5b981580-73e9-64d5-b43e-fa5a5193fae8">
+      <Execution id="783b8fe5-7511-4d33-995e-88140dac6cb2" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="ValidLogin" />
+    </UnitTest>
+    <UnitTest name="TC-U05 Empty e-mail or password is rejected(email: &quot;&quot;, password: &quot;x&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="688cd32c-ba6f-13ac-4ec5-9880a169cf27">
+      <Execution id="8fceba8a-8d08-4d1f-a2d9-d479e6ac1bcf" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="EmptyInput" />
+    </UnitTest>
+    <UnitTest name="TC-S09 A new upload while the previous version is still waiting for review is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="96b9ee52-b874-067e-ec3d-10b803db9b03">
+      <Execution id="397736f9-007c-4dc1-95e3-51d85d7b0ebf" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="UploadWhilePendingReview" />
+    </UnitTest>
+    <UnitTest name="TC-G10 A student without a group creates a group with a partner (SVTP-7)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="739ba9a2-e113-e1aa-1b0c-3315fd4ed467">
+      <Execution id="9280251e-3aa3-487c-9695-f71615de7ed4" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="StudentCreatesOwnGroup" />
+    </UnitTest>
+    <UnitTest name="TC-S05 A student cannot upload to another group's task" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="d39af161-293e-72b0-0094-415edb561451">
+      <Execution id="331c012a-e177-4f3a-9a36-f71cd3fbd9de" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="OtherGroupUpload" />
+    </UnitTest>
+    <UnitTest name="TC-U04 Login e-mail is case-insensitive and trimmed(email: &quot;  s1@test.edu &quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="4febda4f-6185-e459-df1c-e788018ede60">
+      <Execution id="02c5068f-a944-425c-ae35-83a4676dafda" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="EmailNormalised" />
+    </UnitTest>
+    <UnitTest name="TC-I11 Appointment request -&gt; advisor approval over HTTP books the slot" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="74cf3e55-1959-8233-7dde-3f967cd2aac0">
+      <Execution id="be09cbc4-b080-4d74-8b6e-d028ffd35dc9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AppointmentFlow" />
+    </UnitTest>
+    <UnitTest name="TC-I03 Invalid login shows an error and does not sign in" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="439186b0-8645-b9b5-2ba4-b213d7439fef">
+      <Execution id="30162999-202c-4e09-8af5-1495967e345a" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="InvalidLogin" />
+    </UnitTest>
+    <UnitTest name="TC-R06 After a revision request the student can upload V2" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="c8946795-b5ca-052a-9467-56b023f5d06f">
+      <Execution id="6841d190-0fc3-4ca6-889c-794fe2b767c5" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="ResubmitAfterRevision" />
+    </UnitTest>
+    <UnitTest name="TC-S01 On-time upload creates V1, is not late and moves the task to In Review" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="bff77a9d-622d-8958-6ff0-2eea8aba0d21">
+      <Execution id="e7fe32cb-fbf0-4296-8e3f-5624b2376187" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="OnTimeUpload" />
+    </UnitTest>
+    <UnitTest name="TC-U09 Unknown role or invalid e-mail is rejected(email: &quot;not-an-email&quot;, role: &quot;Student&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="29aa79e1-ee8d-9314-457e-73a617a94d91">
+      <Execution id="fe8bc65a-da5a-4c08-b9b5-739fbdd0cb45" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="InvalidRoleOrEmail" />
+    </UnitTest>
+    <UnitTest name="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485761, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="b5ffd80a-4415-af11-3217-188f882b9c1c">
+      <Execution id="83f8032b-932e-4b62-9f46-4863d61a02e4" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileSize" />
+    </UnitTest>
+    <UnitTest name="TC-P04 Overlapping slot is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="9bfe01b1-a8a6-792a-026d-64e1a4c0dc8c">
+      <Execution id="207e91ed-0f3a-46d1-9444-7b361e42f845" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="OverlappingSlot" />
+    </UnitTest>
+    <UnitTest name="TC-G08 Empty or duplicate group name is rejected(name: &quot;Group A&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="076aa989-6aa3-a5df-eaf4-80b07df39af4">
+      <Execution id="c4a251c9-3ec3-4780-8c93-c0001d5a8c75" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="InvalidGroupName" />
+    </UnitTest>
+    <UnitTest name="TC-I12 Admin creates an account that can then log in" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5995b79d-cc55-ac7c-2076-4d15cf870751">
+      <Execution id="79d5c3cf-411f-4a58-a5c0-16f4cd70a44f" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AdminCreatesUser" />
+    </UnitTest>
+    <UnitTest name="TC-P02 End time equal to start time is rejected (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="847c7a21-faa8-76dc-5823-a2188d5e13f1">
+      <Execution id="10f26b72-105b-45ff-b0b4-89c7888ef144" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="EndEqualsStart" />
+    </UnitTest>
+    <UnitTest name="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 151, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="196212d3-2132-191e-1b19-22a4e4d933b3">
+      <Execution id="0626d5ab-35f8-4bef-a585-504fdfaa3991" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="TitleLength" />
+    </UnitTest>
+    <UnitTest name="TC-U06 Password of 7 characters is rejected (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="30a0b8a3-696f-c020-087f-e7225a4b77ed">
+      <Execution id="9e316051-2fdc-4fdf-9fdd-6d55adcfd92a" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="PasswordTooShort" />
+    </UnitTest>
+    <UnitTest name="TC-I04 Non-admin users cannot open admin pages(email: &quot;ayse.yilmaz@sas.edu&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="168ee26d-bdc1-57c7-009d-a6b3b527f642">
+      <Execution id="91e80973-6527-42d5-a8aa-38927d58fa38" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AdminPagesForbidden" />
+    </UnitTest>
+    <UnitTest name="TC-G12 A partner who already belongs to a group is rejected and no group is created" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="fc583cae-7791-c65f-a83c-c2d24ea3ba33">
+      <Execution id="a60f75f9-a6b9-4c0b-815d-733854d61edd" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="PartnerInOtherGroup" />
+    </UnitTest>
+    <UnitTest name="TC-U04 Login e-mail is case-insensitive and trimmed(email: &quot;S1@TEST.EDU&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="e4ca124c-9820-dd2e-e5a2-199fbc64b62f">
+      <Execution id="47658e53-2841-4b28-92c2-a205ee42ea56" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="EmailNormalised" />
+    </UnitTest>
+    <UnitTest name="TC-A02 Deadline equal to now is rejected (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="22cb0824-907a-ca77-a356-c6145515eea5">
+      <Execution id="85cec25b-40db-4138-b9ce-983d2d8d51b2" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="DeadlineNow" />
+    </UnitTest>
+    <UnitTest name="TC-S03 Upload one second after the deadline is marked late (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="022d3808-f51f-5ef2-bb06-63cf559bcc87">
+      <Execution id="0085ce7c-7890-44cc-9da3-417c046cc6d1" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="UploadAfterDeadline" />
+    </UnitTest>
+    <UnitTest name="TC-S02 Upload exactly at the deadline is not late (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="a729391d-b969-1b70-0a96-533a25444fa0">
+      <Execution id="ec0b859f-aaa1-4cf0-b1ef-fa39090dac35" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="UploadAtDeadline" />
+    </UnitTest>
+    <UnitTest name="TC-U05 Empty e-mail or password is rejected(email: &quot;s1@test.edu&quot;, password: &quot;&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="07b6d677-d9aa-594e-6110-9da09930d613">
+      <Execution id="8b0ef4c7-ba07-4509-a24a-53f7887ac3a0" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="EmptyInput" />
+    </UnitTest>
+    <UnitTest name="TC-A01 Deadline in the past is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="87204b73-93c3-b39f-0185-f654b2fe2246">
+      <Execution id="ee1aa4ed-9f7b-4676-9a8d-7d266bb835f5" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="DeadlineInPast" />
+    </UnitTest>
+    <UnitTest name="TC-P10 Approved or rejected requests cannot be decided again" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="34882fbd-94dd-0afd-416b-25051bfcedbf">
+      <Execution id="00e8792c-bb6e-4758-b77b-78d9b47e26d9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="DecideTwice" />
+    </UnitTest>
+    <UnitTest name="TC-P13 A student without a group cannot request an appointment" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="f894a867-66b1-ce71-1b3f-0c80a98fb1b4">
+      <Execution id="e28a8142-2e5c-4654-a3a7-aa9ff78c908d" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="NoGroup" />
+    </UnitTest>
+    <UnitTest name="TC-G08 Empty or duplicate group name is rejected(name: &quot;   &quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="6f0a67f5-25e7-5f4b-b94a-648445e0d76a">
+      <Execution id="94db6a4e-0b2b-4fb6-9093-a72dc6eec8e5" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="InvalidGroupName" />
+    </UnitTest>
+    <UnitTest name="TC-P16 A slot with an active request cannot be deleted" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="311a08ba-3711-7a9c-d1ec-2a88ddfc555d">
+      <Execution id="764256e8-7830-431e-8127-26db317b23e0" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="DeleteRequestedSlot" />
+    </UnitTest>
+    <UnitTest name="TC-I07 Student task list shows only the own group's tasks" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5cbb311b-0862-fd61-1b25-08b26587d123">
+      <Execution id="5cc5b66c-93b0-407a-8a04-26ea92c8e010" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="StudentTaskList" />
+    </UnitTest>
+    <UnitTest name="TC-A03 Deadline one minute in the future is accepted (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="96af000f-781f-85ce-dfe6-af93dd7540da">
+      <Execution id="dbe255b7-c306-412d-8cab-b13e38dd60af" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="DeadlineJustFuture" />
+    </UnitTest>
+    <UnitTest name="TC-I08 Upload -&gt; download -&gt; advisor approval works end to end over HTTP" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="40383973-edcf-2f6c-966f-4b90f63dea9e">
+      <Execution id="d6353104-5034-455d-bd50-222b52cd46c9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="UploadAndApprove" />
+    </UnitTest>
+    <UnitTest name="TC-I13 Advisor adds and deletes available hours over HTTP; students cannot open the page" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="60a75173-d595-7872-b68d-c0a2aae267ba">
+      <Execution id="f7f5cef7-2179-4005-9be9-74f5ad9a129c" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AvailabilityPages" />
+    </UnitTest>
+    <UnitTest name="TC-U07 Password of 8 characters is accepted (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="877ed686-9dee-0c3d-23d2-b0b9b7e5696f">
+      <Execution id="5e7acc21-84c8-4c19-870a-38f827100186" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="PasswordMinLength" />
+    </UnitTest>
+    <UnitTest name="TC-R04 Another group's advisor cannot review the submission" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="863394f8-8049-6541-c852-3b493c5a1930">
+      <Execution id="21c0db62-20e2-4f05-a373-084a7becd328" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="OtherAdvisorReview" />
+    </UnitTest>
+    <UnitTest name="TC-R05 A submission cannot be reviewed twice" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="75d16d59-c0cf-0eb1-8840-c70a6fcfcb61">
+      <Execution id="03052cfc-3b1e-4314-8143-83f791e31d2f" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="ReviewTwice" />
+    </UnitTest>
+    <UnitTest name="TC-P09 Pending -&gt; Rejected keeps the slot free" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="91e1ecf4-52f0-3ace-0d27-6ac8dfa489d9">
+      <Execution id="3e528570-195f-4198-abb2-2e42639cebf6" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="RejectKeepsSlotFree" />
+    </UnitTest>
+    <UnitTest name="TC-A05 Title length boundaries (0, 150, 151 characters)(length: 150, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="a19cd025-ecbf-57f1-ac55-7bdf84e2e7ab">
+      <Execution id="d11f89b8-ccfc-4ffc-b8e3-6dced940f70b" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="TitleLength" />
+    </UnitTest>
+    <UnitTest name="TC-I10 POST without anti-forgery token is rejected (400)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="cba3f951-cf45-dcc9-2458-195d7c450c8d">
+      <Execution id="2ff0491d-2adc-4df9-90b0-403a16c67b89" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="MissingAntiForgery" />
+    </UnitTest>
+    <UnitTest name="TC-P06 Students cannot define available hours" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="7f7038fc-63c4-a4fc-9713-d9a55cee4356">
+      <Execution id="6ba0615d-752c-4785-a124-a704d77684e0" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="StudentCannotAddSlot" />
+    </UnitTest>
+    <UnitTest name="TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 240, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="e4160fd7-70e3-5938-b76f-f7b7f6b9ee11">
+      <Execution id="6539d6da-8b93-47a6-a6f2-a738e3eeb7cc" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="SlotLength" />
+    </UnitTest>
+    <UnitTest name="TC-P03 Slot length boundaries (4 h accepted, 4 h 1 min rejected)(minutes: 241, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="f0bc0157-57e8-b257-85ab-0ddea1e56909">
+      <Execution id="b65c3c46-085a-46d0-950f-d7024d6d18e7" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="SlotLength" />
+    </UnitTest>
+    <UnitTest name="TC-G02 Adding the 2nd student (capacity boundary) succeeds" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="1ab9280f-ab15-ad4a-9cb4-aa43e97f6410">
+      <Execution id="4d875ea1-debc-4231-86e3-1042b16ea812" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="SecondStudent" />
+    </UnitTest>
+    <UnitTest name="TC-U08 Duplicate e-mail is rejected regardless of case" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="19548a90-516b-3d8d-4d66-daca7beeba28">
+      <Execution id="615bd478-767f-4ca6-bd81-d73ad004b821" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="DuplicateEmail" />
+    </UnitTest>
+    <UnitTest name="TC-A04 Advisor cannot assign a task to another advisor's group" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="bc778527-71a6-71e3-5d46-f9efb508034b">
+      <Execution id="4f840678-eab3-4c47-8d95-3223099019b9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="OtherAdvisorsGroup" />
+    </UnitTest>
+    <UnitTest name="TC-P05 Adjacent slot (end = next start) is accepted (boundary)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="786a75bf-593c-2d55-9b8c-c456f9190acc">
+      <Execution id="68f17b90-b6db-4778-bb57-a2bcf6e12211" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="AdjacentSlot" />
+    </UnitTest>
+    <UnitTest name="TC-P14 The same group cannot request the same slot twice" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="6e556f63-1367-22ac-f288-17100cf02523">
+      <Execution id="334d4a1e-0dc3-41e9-8b86-052d81dee985" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="DuplicateRequest" />
+    </UnitTest>
+    <UnitTest name="TC-P01 Slot starting in the past is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="2db3f262-65cc-7398-5136-b76534096531">
+      <Execution id="e00f151d-9c5c-419e-9cc5-fe5638e87e4f" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="SlotInPast" />
+    </UnitTest>
+    <UnitTest name="TC-G03 Adding a 3rd student is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="97f68ffa-30e6-f390-4ee4-39b53fb65b52">
+      <Execution id="6207bc1c-4b43-4f2f-a9d1-463f4e62803e" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="ThirdStudent" />
+    </UnitTest>
+    <UnitTest name="TC-R02 Request revision with feedback -&gt; Revision Requested, task In Progress" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="42f44b75-1cfe-ff8d-7ea2-969b3120339c">
+      <Execution id="e1bdb739-c421-41f3-bc87-fbb0791fcd7d" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="RequestRevision" />
+    </UnitTest>
+    <UnitTest name="TC-G06 Assigning an advisor to a group succeeds" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="4cb193bc-3126-7ff2-385c-d54fdd0c68eb">
+      <Execution id="2df35903-168c-4186-8c1d-a311dcff78f1" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="AssignAdvisor" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;report.DOCX&quot;, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="0fd993ee-51c4-f3d6-a943-ff15517eeef1">
+      <Execution id="651d50c7-66e3-4fdb-be6f-484d85e65328" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-I09 Admin adding a third student to a full group sees an error" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="fae534d5-40a6-033a-5cb9-e2d341b5557e">
+      <Execution id="deae6f3b-4d40-4100-aca0-87f3d01034cd" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AdminFullGroup" />
+    </UnitTest>
+    <UnitTest name="TC-P12 A student cannot book another advisor's slot" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="b7e20c6b-2518-f9ef-35a5-7b0154059694">
+      <Execution id="4b009f90-b0c3-4985-8ab2-8ea0b5982bbb" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="OtherAdvisorsSlot" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;code.zip&quot;, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5dcfbecd-df87-54ac-ae1f-6286796dfaaf">
+      <Execution id="21d66eec-9dfb-48f5-9ad9-f5aeac90bc12" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-P17 A request whose slot time has already passed cannot be approved" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="2736d465-f420-5136-2b93-d765402d92e0">
+      <Execution id="68d0a278-c77a-4065-89a6-a8e6c55b5374" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="ApprovePastSlot" />
+    </UnitTest>
+    <UnitTest name="TC-G04 A student who is already in another group cannot be added" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="90b69994-7c91-83aa-a4f6-e9f19e5d2f64">
+      <Execution id="324a758e-bdbd-43e2-b7b1-aa9783da22ec" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="StudentInOtherGroup" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;slides.pptx&quot;, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="a2d7caf4-4574-5317-e2b1-53d4a64e709c">
+      <Execution id="e7889e7c-cf0f-430f-a4a8-0877a0bb0c3e" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-R01 Approve -&gt; submission Approved, task Done" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="4fb471f8-fa7c-f712-1cf7-2b443296bfda">
+      <Execution id="6a94b6d7-7666-4818-86b7-8f948e77cf45" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="Approve" />
+    </UnitTest>
+    <UnitTest name="TC-S06 File type partitions (allowed vs. rejected extensions)(name: &quot;noextension&quot;, expected: False)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="582c5d36-677f-d102-9e46-c7f9bad82bde">
+      <Execution id="a8c1f104-0543-4ef3-8cec-ca9bdebc2dea" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileTypes" />
+    </UnitTest>
+    <UnitTest name="TC-G07 Assigning a student as advisor is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="32250327-fd78-eb39-bef7-b2e0ab2bc042">
+      <Execution id="15b0145c-913b-4559-9510-2dcc8b975ec9" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="AssignStudentAsAdvisor" />
+    </UnitTest>
+    <UnitTest name="TC-U01 Valid e-mail and password log the user in" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="6815f8f8-d550-38cc-4c6a-9e61cdcc1251">
+      <Execution id="87ab9e07-39c1-4121-915d-4e31fd74ded4" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="ValidCredentials" />
+    </UnitTest>
+    <UnitTest name="TC-I04 Non-admin users cannot open admin pages(email: &quot;efe.koca@sas.edu&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="5c714fdb-40d7-d4a6-1034-099f59387cf4">
+      <Execution id="3e905b25-4a16-4f1f-914d-46f040725f50" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AdminPagesForbidden" />
+    </UnitTest>
+    <UnitTest name="TC-R03 Request revision without feedback is rejected" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="b7d86e29-585c-f329-3700-398257304c2d">
+      <Execution id="0f02d115-6972-4a19-abc5-e2f1841ff511" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="RevisionNeedsFeedback" />
+    </UnitTest>
+    <UnitTest name="TC-G08 Empty or duplicate group name is rejected(name: &quot;&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="7d7e163e-8924-526a-58ba-126132234221">
+      <Execution id="f29a83e6-c56b-40db-83bb-36cb0f6079a6" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.GroupServiceTests" name="InvalidGroupName" />
+    </UnitTest>
+    <UnitTest name="TC-P07 Request in own advisor's free slot -&gt; Pending" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="2b2174fa-83c0-fca4-fb42-38b6abcd0314">
+      <Execution id="a026573e-3c22-4be9-837f-5ae984dc7a4b" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AppointmentServiceTests" name="RequestPending" />
+    </UnitTest>
+    <UnitTest name="TC-I06 Advisor cannot open a group that is not assigned to him/her" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="7dcbaa5a-960c-cb07-50fd-4246c23cc203">
+      <Execution id="e6126538-af6c-4043-b3bf-05a7c324031d" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Integration.WebFlowTests" name="AdvisorOtherGroupForbidden" />
+    </UnitTest>
+    <UnitTest name="TC-U09 Unknown role or invalid e-mail is rejected(email: &quot;x@test.edu&quot;, role: &quot;Teacher&quot;)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="3d3637a3-7316-5b23-9ef2-072cfe368ede">
+      <Execution id="0a86cf12-ebc0-4877-af2b-e6c53ad1384f" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.UserServiceTests" name="InvalidRoleOrEmail" />
+    </UnitTest>
+    <UnitTest name="TC-S07 File size boundaries (0 B, 1 B, 10 MB, 10 MB + 1 B)(size: 10485760, expected: True)" storage="/home/runner/work/studentadvisorsystem/studentadvisorsystem/studentadvisorsystem.tests/bin/release/net8.0/studentadvisorsystem.tests.dll" id="ad00842b-f698-9ab1-218f-93cfe94b7a1e">
+      <Execution id="04b64f71-993a-408b-bcbd-b0035a86c4ec" />
+      <TestMethod codeBase="/home/runner/work/StudentAdvisorSystem/StudentAdvisorSystem/StudentAdvisorSystem.Tests/bin/Release/net8.0/StudentAdvisorSystem.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="StudentAdvisorSystem.Tests.Unit.AssignmentServiceTests" name="FileSize" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="fae534d5-40a6-033a-5cb9-e2d341b5557e" executionId="deae6f3b-4d40-4100-aca0-87f3d01034cd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42f44b75-1cfe-ff8d-7ea2-969b3120339c" executionId="e1bdb739-c421-41f3-bc87-fbb0791fcd7d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="847c7a21-faa8-76dc-5823-a2188d5e13f1" executionId="10f26b72-105b-45ff-b0b4-89c7888ef144" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="022d3808-f51f-5ef2-bb06-63cf559bcc87" executionId="0085ce7c-7890-44cc-9da3-417c046cc6d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96af000f-781f-85ce-dfe6-af93dd7540da" executionId="dbe255b7-c306-412d-8cab-b13e38dd60af" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b2174fa-83c0-fca4-fb42-38b6abcd0314" executionId="a026573e-3c22-4be9-837f-5ae984dc7a4b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="22cb0824-907a-ca77-a356-c6145515eea5" executionId="85cec25b-40db-4138-b9ce-983d2d8d51b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0e3e3eaa-298b-291a-1947-7b1a34c7ba2f" executionId="f333b79e-8963-4886-966b-d93b9588f6ca" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6f0a67f5-25e7-5f4b-b94a-648445e0d76a" executionId="94db6a4e-0b2b-4fb6-9093-a72dc6eec8e5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ab9280f-ab15-ad4a-9cb4-aa43e97f6410" executionId="4d875ea1-debc-4231-86e3-1042b16ea812" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4fb471f8-fa7c-f712-1cf7-2b443296bfda" executionId="6a94b6d7-7666-4818-86b7-8f948e77cf45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4cb193bc-3126-7ff2-385c-d54fdd0c68eb" executionId="2df35903-168c-4186-8c1d-a311dcff78f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="142328c0-a3c8-8e88-f30a-2d31c58f0da4" executionId="c53c964e-38ed-4cbb-b45a-59de91bfa8c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6ab2646c-beb6-e502-aca1-d8d51b9398d2" executionId="8e1aa4a4-54cc-4599-8eb8-cf9424de8874" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bc778527-71a6-71e3-5d46-f9efb508034b" executionId="4f840678-eab3-4c47-8d95-3223099019b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f0a9e17-c304-365a-544a-2dff55db13ac" executionId="1ea0c44f-3571-4c80-8d7a-eefd5b02ace9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="786a75bf-593c-2d55-9b8c-c456f9190acc" executionId="68f17b90-b6db-4778-bb57-a2bcf6e12211" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d39af161-293e-72b0-0094-415edb561451" executionId="331c012a-e177-4f3a-9a36-f71cd3fbd9de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2348ef3d-0754-9ea9-d5a6-508400a1f791" executionId="58bf69ba-d369-49bf-9812-24aec82df297" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa482bff-5fe9-f477-b490-86e63b78e068" executionId="0bd70199-4f63-460e-8073-489f66bc1cbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29aa79e1-ee8d-9314-457e-73a617a94d91" executionId="fe8bc65a-da5a-4c08-b9b5-739fbdd0cb45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="97f68ffa-30e6-f390-4ee4-39b53fb65b52" executionId="6207bc1c-4b43-4f2f-a9d1-463f4e62803e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c64dd0f-e08e-91fa-5b19-f9f04ef0f6fb" executionId="6614c296-b543-4147-9a1e-38c40554ec3b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6ab75a3d-4c7b-e9e6-5512-749ae53af859" executionId="d85c9c69-f65d-4510-abe8-cf7e0b56195c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="34882fbd-94dd-0afd-416b-25051bfcedbf" executionId="00e8792c-bb6e-4758-b77b-78d9b47e26d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8946795-b5ca-052a-9467-56b023f5d06f" executionId="6841d190-0fc3-4ca6-889c-794fe2b767c5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d7e163e-8924-526a-58ba-126132234221" executionId="f29a83e6-c56b-40db-83bb-36cb0f6079a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ad9b558-c544-a2f2-4acf-c9cc53ddcac7" executionId="1643a050-7589-4222-8880-ddb36b8d5c3d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="404e21c6-7985-8fdf-84f1-244dfd37593a" executionId="4ffcbd2d-005d-49ab-828d-40393fac2be1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4febda4f-6185-e459-df1c-e788018ede60" executionId="02c5068f-a944-425c-ae35-83a4676dafda" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2736d465-f420-5136-2b93-d765402d92e0" executionId="68d0a278-c77a-4065-89a6-a8e6c55b5374" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="076aa989-6aa3-a5df-eaf4-80b07df39af4" executionId="c4a251c9-3ec3-4780-8c93-c0001d5a8c75" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="168ee26d-bdc1-57c7-009d-a6b3b527f642" executionId="91e80973-6527-42d5-a8aa-38927d58fa38" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="439186b0-8645-b9b5-2ba4-b213d7439fef" executionId="30162999-202c-4e09-8af5-1495967e345a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5b981580-73e9-64d5-b43e-fa5a5193fae8" executionId="783b8fe5-7511-4d33-995e-88140dac6cb2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="87204b73-93c3-b39f-0185-f654b2fe2246" executionId="ee1aa4ed-9f7b-4676-9a8d-7d266bb835f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bbb5f611-bc84-0008-076e-72f4ea605458" executionId="b90766c4-060a-4e68-977f-f8f821745773" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0313c1d5-e2c1-dacb-3d01-1481ebd5e2a4" executionId="c874665a-5f96-419f-b06c-bb97dfa61e0e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4160fd7-70e3-5938-b76f-f7b7f6b9ee11" executionId="6539d6da-8b93-47a6-a6f2-a738e3eeb7cc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="582c5d36-677f-d102-9e46-c7f9bad82bde" executionId="a8c1f104-0543-4ef3-8cec-ca9bdebc2dea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5dcfbecd-df87-54ac-ae1f-6286796dfaaf" executionId="21d66eec-9dfb-48f5-9ad9-f5aeac90bc12" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4ce25cee-183d-80ee-1606-0af0820b13bf" executionId="f95f3fca-3661-451c-9af4-53a1dce619eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cbb311b-0862-fd61-1b25-08b26587d123" executionId="5cc5b66c-93b0-407a-8a04-26ea92c8e010" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fc583cae-7791-c65f-a83c-c2d24ea3ba33" executionId="a60f75f9-a6b9-4c0b-815d-733854d61edd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b0ea65b-123b-b8b8-0e68-b9eaeda3500f" executionId="5a17d484-8422-4a7a-9592-170152058b67" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a2d7caf4-4574-5317-e2b1-53d4a64e709c" executionId="e7889e7c-cf0f-430f-a4a8-0877a0bb0c3e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6815f8f8-d550-38cc-4c6a-9e61cdcc1251" executionId="87ab9e07-39c1-4121-915d-4e31fd74ded4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60a75173-d595-7872-b68d-c0a2aae267ba" executionId="f7f5cef7-2179-4005-9be9-74f5ad9a129c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ffcfd31b-2497-ba2e-ca56-33d5076e4e1a" executionId="b3d1d816-5627-47e6-8116-bfcdd567f03f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67d8b7dc-ab9c-650a-81d9-37a0cccb2900" executionId="33f8962e-10a3-4b54-b704-9923f9e7f8ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4a0bda06-c088-6d8f-5c8e-4673602693bd" executionId="aa433738-144b-4292-9990-c0c1551cd7a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0fd993ee-51c4-f3d6-a943-ff15517eeef1" executionId="651d50c7-66e3-4fdb-be6f-484d85e65328" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cba3f951-cf45-dcc9-2458-195d7c450c8d" executionId="2ff0491d-2adc-4df9-90b0-403a16c67b89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3b2726c5-b4ae-b525-17dd-76345f037dc1" executionId="8797a2df-b1f0-4af7-b935-0fb7fda2c151" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5995b79d-cc55-ac7c-2076-4d15cf870751" executionId="79d5c3cf-411f-4a58-a5c0-16f4cd70a44f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f7038fc-63c4-a4fc-9713-d9a55cee4356" executionId="6ba0615d-752c-4785-a124-a704d77684e0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="90b69994-7c91-83aa-a4f6-e9f19e5d2f64" executionId="324a758e-bdbd-43e2-b7b1-aa9783da22ec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a19cd025-ecbf-57f1-ac55-7bdf84e2e7ab" executionId="d11f89b8-ccfc-4ffc-b8e3-6dced940f70b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07b6d677-d9aa-594e-6110-9da09930d613" executionId="8b0ef4c7-ba07-4509-a24a-53f7887ac3a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7dcbaa5a-960c-cb07-50fd-4246c23cc203" executionId="e6126538-af6c-4043-b3bf-05a7c324031d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="739ba9a2-e113-e1aa-1b0c-3315fd4ed467" executionId="9280251e-3aa3-487c-9695-f71615de7ed4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a729391d-b969-1b70-0a96-533a25444fa0" executionId="ec0b859f-aaa1-4cf0-b1ef-fa39090dac35" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9bfe01b1-a8a6-792a-026d-64e1a4c0dc8c" executionId="207e91ed-0f3a-46d1-9444-7b361e42f845" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f894a867-66b1-ce71-1b3f-0c80a98fb1b4" executionId="e28a8142-2e5c-4654-a3a7-aa9ff78c908d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bff77a9d-622d-8958-6ff0-2eea8aba0d21" executionId="e7fe32cb-fbf0-4296-8e3f-5624b2376187" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b7d86e29-585c-f329-3700-398257304c2d" executionId="0f02d115-6972-4a19-abc5-e2f1841ff511" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="688cd32c-ba6f-13ac-4ec5-9880a169cf27" executionId="8fceba8a-8d08-4d1f-a2d9-d479e6ac1bcf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32250327-fd78-eb39-bef7-b2e0ab2bc042" executionId="15b0145c-913b-4559-9510-2dcc8b975ec9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="91e1ecf4-52f0-3ace-0d27-6ac8dfa489d9" executionId="3e528570-195f-4198-abb2-2e42639cebf6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2db3f262-65cc-7398-5136-b76534096531" executionId="e00f151d-9c5c-419e-9cc5-fe5638e87e4f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96b9ee52-b874-067e-ec3d-10b803db9b03" executionId="397736f9-007c-4dc1-95e3-51d85d7b0ebf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="196212d3-2132-191e-1b19-22a4e4d933b3" executionId="0626d5ab-35f8-4bef-a585-504fdfaa3991" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="311a08ba-3711-7a9c-d1ec-2a88ddfc555d" executionId="764256e8-7830-431e-8127-26db317b23e0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4ef9608-4ffa-2660-44bb-c737031eeaab" executionId="37693d1c-e2b1-465e-acad-b2e176bfc885" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="877ed686-9dee-0c3d-23d2-b0b9b7e5696f" executionId="5e7acc21-84c8-4c19-870a-38f827100186" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e556f63-1367-22ac-f288-17100cf02523" executionId="334d4a1e-0dc3-41e9-8b86-052d81dee985" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b7e20c6b-2518-f9ef-35a5-7b0154059694" executionId="4b009f90-b0c3-4985-8ab2-8ea0b5982bbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19548a90-516b-3d8d-4d66-daca7beeba28" executionId="615bd478-767f-4ca6-bd81-d73ad004b821" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c714fdb-40d7-d4a6-1034-099f59387cf4" executionId="3e905b25-4a16-4f1f-914d-46f040725f50" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="828771f9-8c95-eae6-5f53-8ea23f4d4493" executionId="6771ce33-a908-45fb-8d93-1ebaf3bd10da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0bc0157-57e8-b257-85ab-0ddea1e56909" executionId="b65c3c46-085a-46d0-950f-d7024d6d18e7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75d16d59-c0cf-0eb1-8840-c70a6fcfcb61" executionId="03052cfc-3b1e-4314-8143-83f791e31d2f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="30a0b8a3-696f-c020-087f-e7225a4b77ed" executionId="9e316051-2fdc-4fdf-9fdd-6d55adcfd92a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="40383973-edcf-2f6c-966f-4b90f63dea9e" executionId="d6353104-5034-455d-bd50-222b52cd46c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="863394f8-8049-6541-c852-3b493c5a1930" executionId="21c0db62-20e2-4f05-a373-084a7becd328" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ad00842b-f698-9ab1-218f-93cfe94b7a1e" executionId="04b64f71-993a-408b-bcbd-b0035a86c4ec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4ca124c-9820-dd2e-e5a2-199fbc64b62f" executionId="47658e53-2841-4b28-92c2-a205ee42ea56" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f234577-6be7-a818-880d-88cd040040d8" executionId="745cafaf-8897-4e4d-b570-318feec56d84" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3d3637a3-7316-5b23-9ef2-072cfe368ede" executionId="0a86cf12-ebc0-4877-af2b-e6c53ad1384f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74cf3e55-1959-8233-7dde-3f967cd2aac0" executionId="be09cbc4-b080-4d74-8b6e-d028ffd35dc9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b5ffd80a-4415-af11-3217-188f882b9c1c" executionId="83f8032b-932e-4b62-9f46-4863d61a02e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="91" executed="91" passed="91" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.11]   Discovering: StudentAdvisorSystem.Tests
+[xUnit.net 00:00:00.15]   Discovered:  StudentAdvisorSystem.Tests
+[xUnit.net 00:00:00.15]   Starting:    StudentAdvisorSystem.Tests
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      PRAGMA journal_mode = 'wal';
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Appointments" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Appointments" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "GroupID" INTEGER NOT NULL,
+          "SlotID" INTEGER NULL,
+          "RequestedByID" INTEGER NULL,
+          "AppointmentDate" TEXT NOT NULL,
+          "Topic" TEXT NULL,
+          "Status" TEXT NOT NULL,
+          CONSTRAINT "FK_Appointments_AvailabilitySlots_SlotID" FOREIGN KEY ("SlotID") REFERENCES "AvailabilitySlots" ("ID") ON DELETE RESTRICT,
+          CONSTRAINT "FK_Appointments_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Assignments" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Assignments" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "GroupID" INTEGER NOT NULL,
+          "Title" TEXT NOT NULL,
+          "Description" TEXT NULL,
+          "DueDate" TEXT NOT NULL,
+          "Status" TEXT NOT NULL,
+          CONSTRAINT "FK_Assignments_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "AvailabilitySlots" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_AvailabilitySlots" PRIMARY KEY AUTOINCREMENT,
+          "AdvisorID" INTEGER NOT NULL,
+          "StartTime" TEXT NOT NULL,
+          "EndTime" TEXT NOT NULL,
+          "IsBooked" INTEGER NOT NULL,
+          CONSTRAINT "FK_AvailabilitySlots_Users_AdvisorID" FOREIGN KEY ("AdvisorID") REFERENCES "Users" ("ID") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "ProjectGroups" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_ProjectGroups" PRIMARY KEY AUTOINCREMENT,
+          "GroupName" TEXT NOT NULL,
+          "AdvisorID" INTEGER NULL,
+          CONSTRAINT "FK_ProjectGroups_Users_AdvisorID" FOREIGN KEY ("AdvisorID") REFERENCES "Users" ("ID") ON DELETE RESTRICT
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Users" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Users" PRIMARY KEY AUTOINCREMENT,
+          "FullName" TEXT NOT NULL,
+          "Email" TEXT NOT NULL,
+          "PasswordHash" TEXT NOT NULL,
+          "Role" TEXT NOT NULL,
+          "GroupID" INTEGER NULL,
+          CONSTRAINT "FK_Users_ProjectGroups_GroupID" FOREIGN KEY ("GroupID") REFERENCES "ProjectGroups" ("ID") ON DELETE SET NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Submissions" (
+          "ID" INTEGER NOT NULL CONSTRAINT "PK_Submissions" PRIMARY KEY AUTOINCREMENT,
+          "AssignmentID" INTEGER NOT NULL,
+          "StudentID" INTEGER NOT NULL,
+          "FileURL" TEXT NOT NULL,
+          "OriginalFileName" TEXT NULL,
+          "Version" TEXT NOT NULL,
+          "SubmissionDate" TEXT NOT NULL,
+          "IsLate" INTEGER NOT NULL,
+          "ReviewStatus" TEXT NOT NULL,
+          "Feedback" TEXT NULL,
+          "ReviewedAt" TEXT NULL,
+          CONSTRAINT "FK_Submissions_Assignments_AssignmentID" FOREIGN KEY ("AssignmentID") REFERENCES "Assignments" ("ID") ON DELETE CASCADE,
+          CONSTRAINT "FK_Submissions_Users_StudentID" FOREIGN KEY ("StudentID") REFERENCES "Users" ("ID") ON DELETE RESTRICT
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Appointments_GroupID" ON "Appointments" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Appointments_SlotID" ON "Appointments" ("SlotID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Assignments_GroupID" ON "Assignments" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_AvailabilitySlots_AdvisorID" ON "AvailabilitySlots" ("AdvisorID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_ProjectGroups_AdvisorID" ON "ProjectGroups" ("AdvisorID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Submissions_AssignmentID" ON "Submissions" ("AssignmentID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Submissions_StudentID" ON "Submissions" ("StudentID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE UNIQUE INDEX "IX_Users_Email" ON "Users" ("Email");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Users_GroupID" ON "Users" ("GroupID");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS "u")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 13), @p1='?' (Size = 12), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 5)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 19), @p1='?' (Size = 15), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 20), @p1='?' (Size = 16), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 16), @p1='?' (Size = 8), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 21), @p1='?' (Size = 13), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 18), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 18), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ProjectGroups" ("AdvisorID", "GroupName")
+      VALUES (@p0, @p1)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 24)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ProjectGroups" ("AdvisorID", "GroupName")
+      VALUES (@p0, @p1)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" SET "GroupID" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 31), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 12)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 18), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?' (Size = 5), @p5='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Assignments" ("AdvisorID", "Description", "DueDate", "GroupID", "Status", "Title")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {5548da24-44d9-435a-bba5-a7e2249208ef} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."GroupName" LIKE 'Group A%'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = 'elif.sahin@sas.edu'
+      LIMIT 1
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Advisor'
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Student' AND "u"."GroupID" IS NULL
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      LEFT JOIN "Users" AS "u0" ON "p"."ID" = "u0"."GroupID"
+      ORDER BY "p"."GroupName", "p"."ID", "u"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "t"."ID", "t"."AdvisorID", "t"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM (
+          SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+          FROM "ProjectGroups" AS "p"
+          WHERE "p"."ID" = @__groupId_0
+          LIMIT 2
+      ) AS "t"
+      LEFT JOIN "Users" AS "u" ON "t"."ID" = "u"."GroupID"
+      ORDER BY "t"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Advisor'
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Role" = 'Student' AND "u"."GroupID" IS NULL
+      ORDER BY "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      LEFT JOIN "Users" AS "u0" ON "p"."ID" = "u0"."GroupID"
+      ORDER BY "p"."GroupName", "p"."ID", "u"."ID"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "t"."ID", "t"."AdvisorID", "t"."GroupName", "t"."ID0", "u0"."ID", "u0"."Email", "u0"."FullName", "u0"."GroupID", "u0"."PasswordHash", "u0"."Role", "t"."Email", "t"."FullName", "t"."GroupID", "t"."PasswordHash", "t"."Role"
+      FROM (
+          SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID" AS "ID0", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+          FROM "ProjectGroups" AS "p"
+          LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+          WHERE "p"."ID" = @__user_GroupID_0
+          LIMIT 2
+      ) AS "t"
+      LEFT JOIN "Users" AS "u0" ON "t"."ID" = "u0"."GroupID"
+      ORDER BY "t"."ID", "t"."ID0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0 AND "a"."Status" &lt;&gt; 'Done'
+      ORDER BY "a"."DueDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*)
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0 AND "a"."Status" = 'Pending'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 13)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS "u"
+          WHERE "u"."Email" = @__normalized_0)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 21), @p1='?' (Size = 10), @p2='?' (DbType = Int32), @p3='?' (Size = 84), @p4='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Email", "FullName", "GroupID", "PasswordHash", "Role")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      ORDER BY "u"."Role", "u"."FullName"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 20)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupNameStart_0_startswith='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "p"."GroupName" LIKE @__groupNameStart_0_startswith ESCAPE '\'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__userId_0
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__advisorId_0='?' (DbType = Int32), @__start_1='?' (DbType = DateTime), @__end_2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "AvailabilitySlots" AS "a"
+          WHERE "a"."AdvisorID" = @__advisorId_0 AND @__start_1 &lt; "a"."EndTime" AND @__end_2 &gt; "a"."StartTime")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "AvailabilitySlots" ("AdvisorID", "EndTime", "IsBooked", "StartTime")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__start_0='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."StartTime" = @__start_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__userId_0
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Appointments" AS "a"
+          WHERE "a"."SlotID" = @__slotId_0 AND "a"."Status" &lt;&gt; 'Rejected')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      DELETE FROM "AvailabilitySlots"
+      WHERE "ID" = @p0
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "AvailabilitySlots" AS "a"
+          WHERE "a"."ID" = @__slotId_0)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "AvailabilitySlots" AS "a"
+      INNER JOIN "Users" AS "u" ON "a"."AdvisorID" = "u"."ID"
+      WHERE "u"."Email" = 'mehmet.demir@sas.edu' AND NOT ("a"."IsBooked")
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 18)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      WHERE "p"."ID" = @__user_GroupID_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_AdvisorID_0='?' (DbType = Int32), @__now_1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__group_AdvisorID_0 AND NOT ("a"."IsBooked") AND "a"."StartTime" &gt; @__now_1
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName", "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "ProjectGroups" AS "p"
+      LEFT JOIN "Users" AS "u" ON "p"."AdvisorID" = "u"."ID"
+      WHERE "p"."ID" = @__user_GroupID_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_AdvisorID_0='?' (DbType = Int32), @__now_1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."AdvisorID" = @__group_AdvisorID_0 AND NOT ("a"."IsBooked") AND "a"."StartTime" &gt; @__now_1
+      ORDER BY "a"."StartTime"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__group_ID_0='?' (DbType = Int32), @__slotId_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Appointments" AS "a"
+          WHERE "a"."GroupID" = @__group_ID_0 AND "a"."SlotID" = @__slotId_1 AND "a"."Status" &lt;&gt; 'Rejected')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32), @p5='?' (Size = 7), @p6='?' (Size = 17)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Appointments" ("AdvisorID", "AppointmentDate", "GroupID", "RequestedByID", "SlotID", "Status", "Topic")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__slotId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Appointments" AS "a"
+      WHERE "a"."SlotID" = @__slotId_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 20)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_ID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."AdvisorID" = @__user_ID_0
+      ORDER BY "a"."AppointmentDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__appointmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic", "a0"."ID", "a0"."AdvisorID", "a0"."EndTime", "a0"."IsBooked", "a0"."StartTime"
+      FROM "Appointments" AS "a"
+      LEFT JOIN "AvailabilitySlots" AS "a0" ON "a"."SlotID" = "a0"."ID"
+      WHERE "a"."ID" = @__appointmentId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__appointment_SlotID_0='?' (DbType = Int32), @__appointment_ID_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."SlotID" = @__appointment_SlotID_0 AND "a"."ID" &lt;&gt; @__appointment_ID_1 AND "a"."Status" = 'Pending'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Appointments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      UPDATE "AvailabilitySlots" SET "IsBooked" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."AppointmentDate", "a"."GroupID", "a"."RequestedByID", "a"."SlotID", "a"."Status", "a"."Topic"
+      FROM "Appointments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."EndTime", "a"."IsBooked", "a"."StartTime"
+      FROM "AvailabilitySlots" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__user_GroupID_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."GroupID" = @__user_GroupID_0
+      ORDER BY "a"."DueDate"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 16)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__groupNameStart_0_startswith='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "p"."GroupName" LIKE @__groupNameStart_0_startswith ESCAPE '\'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID"
+      FROM "Assignments" AS "a"
+      WHERE "a"."Title" = 'UML diagrams'
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 21)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 2)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__assignmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Submissions" AS "s"
+          WHERE "s"."AssignmentID" = @__assignmentId_0 AND "s"."ReviewStatus" = 'Pending')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__assignmentId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*)
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__assignmentId_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 9)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Assignments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (Size = 36), @p3='?' (DbType = Boolean), @p4='?' (Size = 10), @p5='?' (Size = 7), @p6='?' (DbType = DateTime), @p7='?' (DbType = Int32), @p8='?' (DbType = DateTime), @p9='?' (Size = 2)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Submissions" ("AssignmentID", "Feedback", "FileURL", "IsLate", "OriginalFileName", "ReviewStatus", "ReviewedAt", "StudentID", "SubmissionDate", "Version")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9)
+      RETURNING "ID";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 18)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__normalized_0='?' (Size = 19)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."Email" = @__normalized_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title", "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "Assignments" AS "a"
+      INNER JOIN "ProjectGroups" AS "p" ON "a"."GroupID" = "p"."ID"
+      WHERE "a"."ID" = @__id_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."AssignmentID" = @__id_0
+      ORDER BY "s"."SubmissionDate" DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__studentIds_0='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      SELECT "u"."ID", "u"."Email", "u"."FullName", "u"."GroupID", "u"."PasswordHash", "u"."Role"
+      FROM "Users" AS "u"
+      WHERE "u"."ID" IN (
+          SELECT "s"."value"
+          FROM json_each(@__studentIds_0) AS "s"
+      )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__submissionId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version", "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Submissions" AS "s"
+      INNER JOIN "Assignments" AS "a" ON "s"."AssignmentID" = "a"."ID"
+      WHERE "s"."ID" = @__submissionId_0
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "p"."ID", "p"."AdvisorID", "p"."GroupName"
+      FROM "ProjectGroups" AS "p"
+      WHERE "p"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 4)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Assignments" SET "Status" = @p0
+      WHERE "ID" = @p1
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 8), @p1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Submissions" SET "ReviewStatus" = @p0, "ReviewedAt" = @p1
+      WHERE "ID" = @p2
+      RETURNING 1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "s"."ID", "s"."AssignmentID", "s"."Feedback", "s"."FileURL", "s"."IsLate", "s"."OriginalFileName", "s"."ReviewStatus", "s"."ReviewedAt", "s"."StudentID", "s"."SubmissionDate", "s"."Version"
+      FROM "Submissions" AS "s"
+      WHERE "s"."ID" = @__p_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "a"."ID", "a"."AdvisorID", "a"."Description", "a"."DueDate", "a"."GroupID", "a"."Status", "a"."Title"
+      FROM "Assignments" AS "a"
+      WHERE "a"."ID" = @__p_0
+      LIMIT 1
+[xUnit.net 00:00:11.17]   Finished:    StudentAdvisorSystem.Tests
+</StdOut>
+    </Output>
+    <CollectorDataEntries>
+      <Collector agentName="runnervm5g69j" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="runnervm5g69j/coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>

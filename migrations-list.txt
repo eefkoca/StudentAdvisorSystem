@@ -1,0 +1,5 @@
+The Entity Framework tools version '8.0.11' is older than that of the runtime '8.0.33'. Update the tools for the latest features and bug fixes. See https://aka.ms/AAc1fbw for more information.
+An error occurred while accessing the database. Continuing without the information provided by the database. Error: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 26 - Error Locating Server/Instance Specified)
+20261106163646_InitialCreate
+20261215152603_DomainModelCompletion
+Pending status not shown. Unable to determine which migrations have been applied. This can happen when your project uses a version of Entity Framework Core lower than 5.0.0 or when an error occurs while accessing the database.
