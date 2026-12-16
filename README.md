@@ -78,7 +78,3 @@ StudentAdvisorSystem.Tests/      xUnit unit + integration tests
 e2e/                             Playwright browser scenarios
 .github/workflows/ci.yml         CI pipeline
 ```
-
-## Use of AI tools
-
-An LLM assistant (Claude) was used to help write code, tests and documentation. All behaviour was checked by running the automated tests and the browser scenarios in CI; the test results in the Dynamic Testing Report come from those runs.
